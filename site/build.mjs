@@ -83,7 +83,8 @@ ${script}
 <div class="intro">
 <h1>${s('h1')}</h1>
 <div><p>${s('lead')}</p>
-<p class="actions"><a class="button" id="get" href="#download">${s('download')}</a><a class="button quiet" href="${up}demo/?lang=${code}">${s('try')}</a></p></div>
+<p class="actions"><a class="button" href="#download">${s('download')}</a><a class="button quiet" href="${up}demo/?lang=${code}">${s('try')}</a></p>
+<p class="systems">${Object.values(FILES).map(([n]) => `<a href="#download">${n}</a>`).join('')}</p></div>
 </div>
 <div class="film">
 <video id="film" src="${up}pictures/move.mp4" poster="${up}pictures/move.webp" width="1920" height="1080" autoplay muted loop playsinline aria-label="${t('sample.move')}"></video>

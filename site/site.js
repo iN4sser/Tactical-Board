@@ -15,13 +15,9 @@ steps.forEach((b) => b.addEventListener('click', () => { film.currentTime = +b.d
 film.addEventListener('timeupdate', follow);
 follow();
 
-// Offer the right download first. Phones and tablets keep the link to the list.
+// Mark the download for this computer in the list of three.
 const agent = navigator.userAgent;
 const os = /Android|iPhone|iPad/.test(agent) || navigator.maxTouchPoints > 2 && /Mac/.test(agent) ? null
   : /Windows/.test(agent) ? 'windows' : /Mac/.test(agent) ? 'macos' : /Linux/.test(agent) ? 'linux' : null;
 const card = os && document.querySelector(`[data-os=${os}]`);
-if (card) {
-  card.classList.add('yours');
-  const get = document.getElementById('get');
-  get.textContent += ` · ${card.querySelector('h3').textContent}`;
-}
+if (card) card.classList.add('yours');

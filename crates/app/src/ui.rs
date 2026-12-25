@@ -5,13 +5,24 @@ use std::sync::atomic::{AtomicU8, Ordering};
 use tactical_board_core::i18n::{Lang, tr};
 use tactical_board_core::text;
 
+#[cfg(not(test))]
 static LANG: AtomicU8 = AtomicU8::new(0);
+// Tests run side by side, and one of them switches languages.
+#[cfg(test)]
+thread_local!(static LANG: AtomicU8 = const { AtomicU8::new(0) });
 
 pub fn set_lang(l: Lang) {
+    #[cfg(not(test))]
     LANG.store(l as u8, Ordering::Relaxed);
+    #[cfg(test)]
+    LANG.with(|v| v.store(l as u8, Ordering::Relaxed));
 }
 pub fn lang() -> Lang {
-    Lang::ALL[LANG.load(Ordering::Relaxed) as usize]
+    #[cfg(not(test))]
+    let l = LANG.load(Ordering::Relaxed);
+    #[cfg(test)]
+    let l = LANG.with(|v| v.load(Ordering::Relaxed));
+    Lang::ALL[l as usize]
 }
 pub fn rtl() -> bool {
     lang().rtl()

@@ -24,7 +24,7 @@ impl App {
             egui::ScrollArea::vertical().scroll_bar_visibility(egui::scroll_area::ScrollBarVisibility::AlwaysHidden).show(ui, |ui| self.tool_rail(ui));
         });
         side(true, "boards").frame(fr(Margin::symmetric(8, 8))).default_size(150.0).size_range(120.0..=260.0).show(root, |ui| self.board_list(ui));
-        side(false, "props").frame(fr(Margin::symmetric(12, 8))).default_size(270.0).size_range(240.0..=380.0).show(root, |ui| {
+        side(false, "props").frame(fr(Margin::symmetric(12, 8))).default_size(288.0).size_range(288.0..=380.0).show(root, |ui| {
             egui::ScrollArea::vertical().auto_shrink([false, false]).show(ui, |ui| {
                 ui.set_max_width(ui.available_width() - 4.0);
                 col(ui, |ui| self.properties(ui));

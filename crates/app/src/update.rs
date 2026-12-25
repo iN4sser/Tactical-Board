@@ -151,7 +151,9 @@ fn replace(data: &[u8], name: &str, target: &Path) -> Result<(), String> {
 
 fn find(dir: &Path, name: &str, depth: u8) -> Option<PathBuf> {
     let list: Vec<PathBuf> = fs::read_dir(dir).ok()?.flatten().map(|e| e.path()).collect();
-    if let Some(p) = list.iter().find(|p| p.file_name().is_some_and(|n| n == name)) {
+    // On Linux the folder in the archive has the same name as the program inside it.
+    let folder = name.ends_with(".app");
+    if let Some(p) = list.iter().find(|p| p.is_dir() == folder && p.file_name().is_some_and(|n| n == name)) {
         return Some(p.clone());
     }
     if depth == 0 {
