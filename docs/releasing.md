@@ -6,7 +6,7 @@
 4. Commit and push, and wait for the tests.
 5. Push a tag: `git tag v1.1.0 && git push origin v1.1.0`
 
-GitHub then builds the three downloads, unpacks each one, exports from it, makes it update itself, and publishes the release only if all of that works. Installed copies pick it up at their next start.
+GitHub then builds the downloads, unpacks each one, exports from it and makes it update itself. Windows and Linux are published as soon as both pass. The macOS download joins the release when a Mac has built it, which can take much longer. Installed copies pick up the release at their next start.
 
 Do not rename the downloads: installed copies look for these exact names.
 

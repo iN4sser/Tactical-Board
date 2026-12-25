@@ -32,6 +32,8 @@ Get the file for your system from the [latest release](https://github.com/iN4sse
 | macOS 11 or later | `tactical-board-macos-universal.zip` | Unzip and move the app to Applications. After the first try, open **System Settings > Privacy & Security** and choose **Open Anyway**. |
 | Linux, 64-bit | `tactical-board-linux-x64.tar.gz` | Unpack and run `tactical-board`. |
 
+The macOS version has not been tried on a real Mac yet. Please [report](https://github.com/iN4sser/tactical-board/issues) any problem.
+
 The warnings appear because the app is not signed with a paid certificate. `SHA256SUMS` in each release lets you check your download.
 
 The app updates itself when a new release appears here. It needs to be in a folder you may write to; otherwise it shows you a download link.

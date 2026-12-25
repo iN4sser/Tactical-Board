@@ -15,3 +15,5 @@ The first release.
 - Library of project folders that can be shared through any sync service
 - English, Arabic, Spanish, Portuguese, French, German and Italian
 - Automatic updates from GitHub Releases on Windows, macOS and Linux
+
+The macOS download is added a little later than the others. It has not been tried on a real Mac yet, so please [report](https://github.com/iN4sser/tactical-board/issues) any problem.
