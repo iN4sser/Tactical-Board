@@ -2,6 +2,7 @@
 // Lessons and sport names come from the app's own text table, so the two cannot drift apart.
 import fs from 'node:fs';
 import path from 'node:path';
+import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -14,6 +15,14 @@ const FILES = {
   macos: ['macOS', 'tactical-board-macos-universal.zip', 'mac'],
   linux: ['Linux', 'tactical-board-linux-x64.tar.gz', 'linux'],
 };
+const icon = (d) => `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="${d}"/></svg>`;
+const ICONS = {
+  windows: icon('M4 4h16v16H4zM12 4v16M4 12h16'),
+  macos: icon('M5 5h14v11H5zM2 20h20'),
+  linux: icon('M3 4h18v16H3zM7 9l3 3-3 3M13 15h4'),
+};
+// The address of a changed file changes too, so that browsers never mix old and new.
+const stamp = (f) => createHash('sha256').update(fs.readFileSync(path.join(root, 'site', f))).digest('hex').slice(0, 8);
 // Seconds at which each step of the video begins.
 const STEPS = [0, 0.6, 3.2, 5.8];
 
@@ -56,7 +65,7 @@ for (const [i, [code, name]] of LANGS.entries()) {
 <link rel="canonical" href="${url(code)}">
 ${LANGS.map(([c]) => `<link rel="alternate" hreflang="${c}" href="${url(c)}">`).join('\n')}
 <link rel="icon" href="${up}icon.png">
-<link rel="stylesheet" href="${up}style.css">
+<link rel="stylesheet" href="${up}style.css?${stamp('style.css')}">
 </head>
 <body>
 <header class="bar">
@@ -83,8 +92,8 @@ ${script}
 <div class="intro">
 <h1>${s('h1')}</h1>
 <div><p>${s('lead')}</p>
-<p class="actions"><a class="button" href="#download">${s('download')}</a><a class="button quiet" href="${up}demo/?lang=${code}">${s('try')}</a></p>
-<p class="systems">${Object.values(FILES).map(([n]) => `<a href="#download">${n}</a>`).join('')}</p></div>
+<p class="get" id="get"><span>${s('download')}</span>${Object.entries(FILES).map(([k, [n]]) => `<a class="button" data-os="${k}" href="${file(k)}">${ICONS[k]}${n}</a>`).join('')}</p>
+<p><a class="button quiet" href="${up}demo/?lang=${code}">${s('try')}</a></p></div>
 </div>
 <div class="film">
 <video id="film" src="${up}pictures/move.mp4" poster="${up}pictures/move.webp" width="1920" height="1080" autoplay muted loop playsinline aria-label="${t('sample.move')}"></video>
@@ -107,7 +116,7 @@ ${[['f1', 3], ['f2', 4], ['f3', 8], ['f4', 6]].map(([k, p]) => `<article><div><h
 <h2>${s('get')}</h2><p>${s('get.p')}</p>
 <div>${Object.entries(FILES).map(([k, [n, f, how]]) => `<article data-os="${k}"><h3>${n}</h3><a class="button" href="${file(k)}">${s('download')}</a><p>${s(how)}</p></article>`).join('')}</div>
 <p class="why">${s('why')}</p>
-</section>`, `<script src="${'../'.repeat(code === 'en' ? 0 : 1)}site.js"></script>`);
+</section>`, `<script src="${'../'.repeat(code === 'en' ? 0 : 1)}site.js?${stamp('site.js')}"></script>`);
 
   page('learn/', `${t('tut.title')}`, (up) => `
 <section class="guide">

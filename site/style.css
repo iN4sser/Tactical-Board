@@ -36,8 +36,11 @@ section, .bar, footer { padding-inline: max(20px, calc((100vw - 1280px) / 2)); }
 .hero { padding-block: 40px 0; background: linear-gradient(var(--paper) 62%, var(--night) 62%); }
 .intro { display: grid; grid-template-columns: 1.25fr 1fr; gap: 24px 64px; align-items: end; }
 .intro p { font-size: 1.2rem; }
-.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
-.intro .systems { display: flex; gap: 20px; margin-top: 14px; font-size: 1rem; color: var(--soft); }
+.get { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; max-width: 480px; margin: 22px 0 10px; }
+.intro .get span { grid-column: 1 / -1; font-size: 1rem; font-weight: 700; }
+.get .button { display: flex; align-items: center; justify-content: center; gap: 9px; padding-inline: 8px; }
+.get svg { flex: none; }
+.get + p .button { width: 100%; max-width: 480px; text-align: center; }
 .film { margin-top: 40px; }
 .film video { width: 100%; aspect-ratio: 16 / 8; object-fit: cover; border-radius: 10px 10px 0 0; background: #2f6f40; }
 .steps { display: grid; grid-template-columns: repeat(4, 1fr); margin: 0; padding: 0 0 40px; list-style: none; }
@@ -103,7 +106,9 @@ kbd { display: inline-block; min-width: 2.1em; padding: 2px 8px; text-align: cen
   .film video { aspect-ratio: 4 / 3; }
   .steps { grid-template-columns: 1fr; padding-bottom: 28px; }
   .steps button { padding: 12px 0; border-top-width: 2px; }
-  .hero { background: linear-gradient(var(--paper) 45%, var(--night) 45%); }
+  .hero { background: none; }
+  .film { margin-inline: -20px; padding-inline: 20px; background: linear-gradient(var(--paper) 90px, var(--night) 90px); }
+  .get .button { font-size: 1rem; }
   .sports ul { grid-template-columns: 1fr 1fr; }
   .features { gap: 56px; }
   .lessons ol { columns: 1; }

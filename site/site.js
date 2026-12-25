@@ -19,5 +19,11 @@ follow();
 const agent = navigator.userAgent;
 const os = /Android|iPhone|iPad/.test(agent) || navigator.maxTouchPoints > 2 && /Mac/.test(agent) ? null
   : /Windows/.test(agent) ? 'windows' : /Mac/.test(agent) ? 'macos' : /Linux/.test(agent) ? 'linux' : null;
-const card = os && document.querySelector(`[data-os=${os}]`);
+const card = os && document.querySelector(`article[data-os=${os}]`);
 if (card) card.classList.add('yours');
+
+// The buttons at the top start the download and move on to the installation notes.
+document.querySelectorAll('#get a').forEach((a) => a.addEventListener('click', () => {
+  document.querySelectorAll('.download article').forEach((c) => c.classList.toggle('yours', c.dataset.os === a.dataset.os));
+  document.getElementById('download').scrollIntoView();
+}));
