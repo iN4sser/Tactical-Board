@@ -44,6 +44,10 @@ On a Mac, use Cmd instead of Ctrl.
 
 Drag empty ground to turn the view, drag with the right button to slide it, and scroll to zoom. **Camera** has ready-made views. With one player selected you can look through that player's eyes. Player actions, such as a header or a dive, are set for each frame.
 
+## Touch screens
+
+Tap to select or place, and drag with one finger to move or draw. Use two fingers to zoom and slide the board. In 3D, one finger on empty ground turns the view. Steps that use Shift or a right click need a keyboard or mouse.
+
 ## Export
 
 | Format | Good for |

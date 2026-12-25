@@ -209,6 +209,78 @@ fn box_selection_copy_and_paste() {
     assert_eq!(r.count(), 5, "locked objects stay");
 }
 
+/// Sends what a touch screen sends: touches, with the first finger also acting as the mouse.
+fn touch(r: &mut Rig, fingers: &[(u64, Pos2)], phase: egui::TouchPhase) {
+    use egui::TouchPhase::*;
+    let mut events = vec![];
+    for (id, pos) in fingers {
+        events.push(Event::Touch { device_id: egui::TouchDeviceId(1), id: egui::TouchId::from(*id), phase, pos: *pos, force: None });
+        if *id == 1 {
+            events.push(Event::PointerMoved(*pos));
+            let pressed = phase == Start;
+            if phase != Move {
+                events.push(Event::PointerButton { pos: *pos, button: PointerButton::Primary, pressed, modifiers: Modifiers::NONE });
+            }
+            if phase == End {
+                events.push(Event::PointerGone);
+            }
+        }
+    }
+    r.run(events);
+}
+
+#[test]
+fn fingers_move_players_and_two_fingers_move_the_view() {
+    use egui::TouchPhase::*;
+    let mut r = Rig::new();
+    r.key(Key::P, Modifiers::NONE);
+    let a = r.screen(pt(-20.0, 5.0));
+    touch(&mut r, &[(1, a)], Start);
+    touch(&mut r, &[(1, a)], End);
+    r.idle(12);
+    assert_eq!(r.count(), 1, "a tap places a player");
+    r.key(Key::V, Modifiers::NONE);
+
+    let b = r.screen(pt(0.0, 10.0));
+    touch(&mut r, &[(1, a)], Start);
+    for i in 1..=6 {
+        touch(&mut r, &[(1, a.lerp(b, i as f32 / 6.0))], Move);
+    }
+    touch(&mut r, &[(1, b)], End);
+    r.idle(3);
+    near(r.at(1), pt(0.0, 10.0));
+
+    // One finger lands on the player and moves a little before the second arrives.
+    let (zoom, far) = (r.app.zoom, b + vec2(120.0, 0.0));
+    touch(&mut r, &[(1, b)], Start);
+    touch(&mut r, &[(1, b - vec2(20.0, 0.0))], Move);
+    touch(&mut r, &[(2, far)], Start);
+    for i in 1..=6 {
+        let d = vec2(10.0 * i as f32, 0.0);
+        touch(&mut r, &[(1, b - vec2(20.0, 0.0) - d), (2, far + d)], Move);
+    }
+    touch(&mut r, &[(2, far + vec2(60.0, 0.0))], End);
+    touch(&mut r, &[(1, b - vec2(140.0, 0.0))], Move);
+    touch(&mut r, &[(1, b - vec2(140.0, 0.0))], End);
+    r.idle(3);
+    assert!(r.app.zoom > zoom * 1.4, "spreading two fingers zooms in: {}", r.app.zoom);
+    near(r.at(1), pt(0.0, 10.0));
+    assert_eq!(r.count(), 1);
+
+    // Both fingers together slide the pitch.
+    let (pan, zoom) = (r.app.pan, r.app.zoom);
+    touch(&mut r, &[(1, b)], Start);
+    touch(&mut r, &[(2, far)], Start);
+    for i in 1..=6 {
+        let d = vec2(0.0, 10.0 * i as f32);
+        touch(&mut r, &[(1, b + d), (2, far + d)], Move);
+    }
+    touch(&mut r, &[(1, b), (2, far)], End);
+    r.idle(3);
+    assert!((r.app.pan.y - pan.y - 60.0).abs() < 12.0 && (r.app.zoom / zoom - 1.0).abs() < 0.02, "{:?} {:?}", pan, r.app.pan);
+    near(r.at(1), pt(0.0, 10.0));
+}
+
 #[test]
 fn frames_bends_and_playback() {
     let mut r = Rig::new();

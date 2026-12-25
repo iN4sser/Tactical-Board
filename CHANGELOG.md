@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1
+
+- Touch screens: pinch to zoom and slide the board with two fingers, in 2D and 3D, without moving a player by accident
+- Players, lines and handles are easier to hit with a finger
+
 ## 1.0.0
 
 The first release.

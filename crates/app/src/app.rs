@@ -1,4 +1,5 @@
 //! Application state, menus, keyboard shortcuts, saving and undo.
+use crate::canvas::Drag;
 use crate::export::{ExportForm, Job};
 use crate::files::{self, Msg, Purpose};
 use crate::paint::Textures;
@@ -106,6 +107,10 @@ pub struct App {
     pub path: Option<PathBuf>,
     pub dirty: bool,
     snapshot: Project,
+    /// The last input came from a finger, which needs larger targets than a mouse.
+    pub finger: bool,
+    /// Two fingers are moving the view; lasts until every finger is lifted.
+    pub pinch: bool,
     undo: Vec<Project>,
     redo: Vec<Project>,
     changed: Option<Instant>,
@@ -249,6 +254,8 @@ impl App {
         let project = samples::demo(sport, raw);
         let mut app = App {
             snapshot: project.clone(),
+            finger: false,
+            pinch: false,
             cam: Camera::preset(Preset::Tactical, &project.boards[0]),
             project,
             path: None,
@@ -1041,6 +1048,16 @@ impl App {
     }
 
     #[cfg(not(target_arch = "wasm32"))]
+    /// Drop an edit that has begun but has not been let go of yet.
+    pub fn abandon_drag(&mut self) {
+        if !matches!(self.drag, Drag::None | Drag::Poly(_) | Drag::Link(_)) {
+            self.drag = Drag::None;
+            self.project = self.snapshot.clone();
+            let have: Vec<Id> = self.b().objects.iter().map(|o| o.id).collect();
+            self.sel.retain(|id| have.contains(id));
+        }
+    }
+
     fn autosave(&mut self) {
         if !self.dirty || self.shot.is_some() || self.autosaved.elapsed().as_secs() < 30 {
             return;

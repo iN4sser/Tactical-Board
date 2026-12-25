@@ -77,12 +77,12 @@ impl App {
                 Kind::Draw { shape, points, stroke } => {
                     let (p, closed) = scene::draw_outline(*shape, points, l, o.scale);
                     let p: Vec<Pt> = p.iter().filter_map(|q| v.project(P3::on(*q, 0.0))).map(|s| s.p).collect();
-                    if stroke.fill.is_some() && inside(at, &p) { Some(5.0) } else { Some(path_dist(at, &p, closed)).filter(|d| *d < 9.0) }
+                    if stroke.fill.is_some() && inside(at, &p) { Some(5.0) } else { Some(path_dist(at, &p, closed)).filter(|d| *d < if self.finger { 18.0 } else { 9.0 }) }
                 }
                 Kind::Link { ids, closed, .. } => {
                     let p = scene::link_points(ids, *closed, live);
                     let p: Vec<Pt> = p.iter().filter_map(|q| v.project(P3::on(*q, 0.0))).map(|s| s.p).collect();
-                    Some(path_dist(at, &p, *closed)).filter(|d| *d < 8.0)
+                    Some(path_dist(at, &p, *closed)).filter(|d| *d < if self.finger { 18.0 } else { 8.0 })
                 }
                 kind => {
                     let r = scene::reach(b, o);
@@ -102,7 +102,7 @@ impl App {
                     if let Kind::Picture { aspect, .. } = kind {
                         rp *= aspect.max(1.0);
                     }
-                    Some(d).filter(|d| *d < rp)
+                    Some(d).filter(|d| *d < if self.finger { rp.max(24.0) } else { rp })
                 }
             };
             if let Some(d) = d {
@@ -137,10 +137,13 @@ impl App {
         }
         let live = if self.playing { anim::sample(self.b(), self.time) } else { anim::still(self.b(), self.frame) };
         let v = self.view(w, h, &live);
-        if !self.playing {
+        self.touches(ui, rect);
+        if !self.playing && !self.pinch {
             self.interact(ui, &resp, rect, &v, &live);
         }
-        self.navigate(ui, &resp, rect);
+        if !self.pinch {
+            self.navigate(ui, &resp, rect);
+        }
 
         // Edits made above show in the same frame.
         let live = if self.playing { live } else { anim::still(self.b(), self.frame) };
@@ -165,6 +168,44 @@ impl App {
         self.view_bar(ui, rect);
     }
 
+    /// Two fingers move and zoom the view. Until both are lifted, neither one edits the board.
+    fn touches(&mut self, ui: &egui::Ui, rect: Rect) {
+        let (two, any, released, mouse) = ui.input(|i| (i.multi_touch(), i.any_touches(), i.pointer.any_released(), i.pointer.hover_pos().is_some()));
+        if any {
+            self.finger = true;
+        } else if !released {
+            self.pinch = false;
+            self.finger &= !mouse;
+        }
+        let Some(m) = two.filter(|m| rect.contains(m.center_pos)) else { return };
+        if !self.pinch {
+            self.pinch = true;
+            self.abandon_drag();
+        }
+        let d = m.translation_delta;
+        if self.view3d {
+            self.cam.dist = (self.cam.dist / m.zoom_delta).clamp(4.0, 500.0);
+            self.slide(d, rect);
+        } else {
+            self.zoom_at(m.zoom_delta, m.center_pos, rect);
+            self.pan = self.pan + pt(d.x, d.y);
+        }
+    }
+
+    /// Zoom the flat view and keep the point at `p` in place.
+    fn zoom_at(&mut self, k: f32, p: Pos2, rect: Rect) {
+        let old = self.zoom;
+        self.zoom = (self.zoom * k).clamp(0.4, 12.0);
+        let (c, f) = (p - rect.center(), self.zoom / old);
+        self.pan = pt(c.x - (c.x - self.pan.x) * f, c.y - (c.y - self.pan.y) * f);
+    }
+
+    /// Move the 3D camera over the ground.
+    fn slide(&mut self, d: egui::Vec2, rect: Rect) {
+        let k = self.cam.dist / rect.height() * 1.2;
+        self.cam.target = self.cam.target + pt(-d.x * k, -d.y * k).rot(self.cam.yaw);
+    }
+
     /// Zoom, pan and orbit.
     fn navigate(&mut self, ui: &egui::Ui, resp: &egui::Response, rect: Rect) {
         let (scroll, zoom) = ui.input(|i| (i.smooth_scroll_delta().y, i.zoom_delta()));
@@ -173,22 +214,14 @@ impl App {
             if self.view3d {
                 self.cam.dist = (self.cam.dist / k).clamp(4.0, 500.0);
             } else {
-                let old = self.zoom;
-                self.zoom = (self.zoom * k).clamp(0.4, 12.0);
-                // Keep the point under the mouse in place.
-                if let Some(p) = resp.hover_pos() {
-                    let c = p - rect.center();
-                    let f = self.zoom / old;
-                    self.pan = pt(c.x - (c.x - self.pan.x) * f, c.y - (c.y - self.pan.y) * f);
-                }
+                self.zoom_at(k, resp.hover_pos().unwrap_or(rect.center()), rect);
             }
         }
         let d = resp.drag_delta();
         let pan = resp.dragged_by(PointerButton::Middle) || resp.dragged_by(PointerButton::Secondary);
         if pan {
             if self.view3d {
-                let k = self.cam.dist / rect.height() * 1.2;
-                self.cam.target = self.cam.target + pt(-d.x * k, -d.y * k).rot(self.cam.yaw);
+                self.slide(d, rect);
             } else {
                 self.pan = self.pan + pt(d.x, d.y);
             }
@@ -475,7 +508,7 @@ impl App {
             && self.b().object(id).is_some_and(|o| !o.locked)
         {
             for (h, p) in self.handles(id, live) {
-                if v.project(P3::on(p, 0.0)).is_some_and(|s| s.p.dist(at) < 12.0) {
+                if v.project(P3::on(p, 0.0)).is_some_and(|s| s.p.dist(at) < if self.finger { 22.0 } else { 12.0 }) {
                     if let Drag::Via(id, i) = h {
                         // Dragging a midpoint inserts a new bend.
                         let n = self.b().state(f, id).via.len();
