@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tactical Board</title>
+<link rel="icon" href="../icon.png">
+<style>
+@font-face { font-family: Barlow; src: url(../fonts/Barlow-Medium.ttf); }
+@font-face { font-family: Tajawal; src: url(../fonts/Tajawal-Medium.ttf); }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #f6f9f8; color: #17252b; }
+canvas { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; outline: none; }
+#loading { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 16px; padding: 24px; text-align: center; font: 18px Barlow, Tajawal, sans-serif; }
+</style>
+</head>
+<body>
+<canvas id="app" tabindex="0"></canvas>
+<div id="loading"><img src="../icon.png" width="72" height="72" alt=""><span></span></div>
+<script type="module">
+const words = WORDS;
+const code = new URLSearchParams(location.search).get('lang') || (navigator.language || 'en').slice(0, 2);
+const [load, fail] = words[code] || words.en;
+document.documentElement.lang = words[code] ? code : 'en';
+document.documentElement.dir = code === 'ar' ? 'rtl' : 'ltr';
+const note = document.querySelector('#loading span');
+note.textContent = load;
+try {
+  if (!document.createElement('canvas').getContext('webgl2') && !document.createElement('canvas').getContext('webgl')) throw new Error('no WebGL');
+  const app = await import('./app.js');
+  await app.default();
+} catch (e) {
+  console.error(e);
+  note.textContent = fail;
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,406 @@
+# Interface text. Columns: key, English, Arabic, Spanish, Portuguese, French, German, Italian. Tabs separate columns; \n is a line break.
+notes	Notes	ملاحظات	Notas	Notas	Notes	Notizen	Note
+unit.min	min	د	min	min	min	Min.	min
+# Sports
+sport.football	Football (soccer)	كرة القدم	Fútbol	Futebol	Football	Fußball	Calcio
+sport.futsal	Futsal	كرة الصالات	Fútbol sala	Futsal	Futsal	Futsal	Calcio a 5
+sport.handball	Handball	كرة اليد	Balonmano	Andebol	Handball	Handball	Pallamano
+sport.basketball	Basketball	كرة السلة	Baloncesto	Basquetebol	Basket-ball	Basketball	Pallacanestro
+sport.volleyball	Volleyball	الكرة الطائرة	Voleibol	Voleibol	Volley-ball	Volleyball	Pallavolo
+sport.beach	Beach volleyball	الكرة الطائرة الشاطئية	Vóley playa	Voleibol de praia	Beach-volley	Beachvolleyball	Beach volley
+sport.rugby	Rugby	الرجبي	Rugby	Râguebi	Rugby	Rugby	Rugby
+sport.fieldhockey	Field hockey	هوكي الميدان	Hockey hierba	Hóquei em campo	Hockey sur gazon	Feldhockey	Hockey su prato
+sport.icehockey	Ice hockey	هوكي الجليد	Hockey hielo	Hóquei no gelo	Hockey sur glace	Eishockey	Hockey su ghiaccio
+sport.floorball	Floorball	فلوربول	Floorball	Floorball	Floorball	Floorball	Floorball
+sport.american	American football	كرة القدم الأمريكية	Fútbol americano	Futebol americano	Football américain	American Football	Football americano
+sport.lacrosse	Lacrosse	لاكروس	Lacrosse	Lacrosse	Crosse	Lacrosse	Lacrosse
+sport.gaelic	Gaelic football	كرة القدم الغيلية	Fútbol gaélico	Futebol gaélico	Football gaélique	Gaelic Football	Calcio gaelico
+sport.tennis	Tennis	التنس	Tenis	Ténis	Tennis	Tennis	Tennis
+sport.padel	Padel	البادل	Pádel	Padel	Padel	Padel	Padel
+sport.badminton	Badminton	الريشة الطائرة	Bádminton	Badminton	Badminton	Badminton	Badminton
+sport.custom	Custom pitch	ملعب مخصص	Campo personalizado	Campo personalizado	Terrain personnalisé	Eigenes Spielfeld	Campo personalizzato
+# Player actions
+act.auto	Automatic	تلقائي	Automático	Automático	Automatique	Automatisch	Automatico
+act.kick	Kick	ركل	Golpear	Chutar	Frappe	Schießen	Calciare
+act.header	Header	ضربة رأس	Cabezazo	Cabeceamento	Tête	Kopfball	Colpo di testa
+act.throw	Throw	رمي	Lanzar	Lançar	Lancer	Werfen	Lanciare
+act.shoot	Shot by hand	تصويب باليد	Tiro con la mano	Remate com a mão	Tir à la main	Wurf aufs Tor	Tiro con la mano
+act.jump	Jump	قفز	Saltar	Saltar	Saut	Springen	Saltare
+act.block	Block	صد	Bloquear	Bloquear	Contre	Blocken	Murare
+act.slide	Slide tackle	انزلاق	Entrada deslizante	Carrinho	Tacle glissé	Grätsche	Scivolata
+act.diveleft	Dive left	ارتماء لليسار	Estirada a la izquierda	Mergulho à esquerda	Plongeon à gauche	Hechtsprung links	Tuffo a sinistra
+act.diveright	Dive right	ارتماء لليمين	Estirada a la derecha	Mergulho à direita	Plongeon à droite	Hechtsprung rechts	Tuffo a destra
+act.celebrate	Celebrate	احتفال	Celebrar	Festejar	Célébrer	Jubeln	Esultare
+act.sit	Sit	جلوس	Sentarse	Sentar	Assis	Sitzen	Seduto
+# Match badges
+badge.captain	Captain	قائد الفريق	Capitán	Capitão	Capitaine	Kapitän	Capitano
+badge.goal	Goal	هدف	Gol	Golo	But	Tor	Gol
+badge.assist	Assist	تمريرة حاسمة	Asistencia	Assistência	Passe décisive	Vorlage	Assist
+badge.yellow	Yellow card	بطاقة صفراء	Tarjeta amarilla	Cartão amarelo	Carton jaune	Gelbe Karte	Cartellino giallo
+badge.red	Red card	بطاقة حمراء	Tarjeta roja	Cartão vermelho	Carton rouge	Rote Karte	Cartellino rosso
+badge.subin	Substituted in	دخل بديلاً	Entra	Entrou	Entré en jeu	Eingewechselt	Entrato
+badge.subout	Substituted out	خرج مستبدلاً	Sale	Saiu	Sorti	Ausgewechselt	Uscito
+badge.injured	Injured	مصاب	Lesionado	Lesionado	Blessé	Verletzt	Infortunato
+badge.star	Best player	أفضل لاعب	Mejor jugador	Melhor jogador	Meilleur joueur	Bester Spieler	Migliore in campo
+# Equipment
+item.cone	Cone	قمع	Cono	Cone	Cône	Hütchen	Cono
+item.marker	Flat marker	علامة مسطحة	Marca plana	Marca plana	Coupelle	Markierungsteller	Cinesino
+item.pole	Pole	عمود	Pica	Estaca	Piquet	Stange	Paletto
+item.flag	Flag	راية	Bandera	Bandeira	Drapeau	Fahne	Bandierina
+item.ladder	Agility ladder	سلم الرشاقة	Escalera	Escada	Échelle de rythme	Koordinationsleiter	Scaletta
+item.hurdle	Hurdle	حاجز	Valla	Barreira	Haie	Hürde	Ostacolo
+item.hoop	Hoop	طوق	Aro	Arco	Cerceau	Reifen	Cerchio
+item.mannequin	Mannequin	مجسم لاعب	Maniquí	Manequim	Mannequin	Freistoßfigur	Sagoma
+item.minigoal	Small goal	مرمى صغير	Miniportería	Minibaliza	Mini-but	Minitor	Porticina
+item.goal	Goal	مرمى	Portería	Baliza	But	Tor	Porta
+item.rebounder	Rebounder	شبكة ارتداد	Rebotador	Rede de ressalto	Rebondeur	Rebounder	Rimbalzatore
+item.bench	Bench	مقعد	Banco	Banco	Banc	Bank	Panca
+item.mat	Mat	بساط	Colchoneta	Colchão	Tapis	Matte	Materassino
+item.step	Step	منصة خطوة	Escalón	Degrau	Marche	Stepper	Step
+# Line styles
+dash.solid	Solid	متصل	Continua	Contínua	Continu	Durchgezogen	Continua
+dash.dashed	Dashed	متقطع	Discontinua	Tracejada	Tirets	Gestrichelt	Tratteggiata
+dash.dotted	Dotted	منقط	Punteada	Pontilhada	Pointillé	Gepunktet	Punteggiata
+dash.wavy	Wavy	متموج	Ondulada	Ondulada	Ondulé	Gewellt	Ondulata
+dash.double	Double	مزدوج	Doble	Dupla	Double	Doppelt	Doppia
+tip.none	None	بدون	Ninguna	Nenhuma	Aucune	Keine	Nessuna
+tip.arrow	Arrow	سهم	Flecha	Seta	Flèche	Pfeil	Freccia
+tip.bar	Bar	خط عرضي	Barra	Barra	Barre	Balken	Barra
+tip.dot	Dot	نقطة	Punto	Ponto	Point	Punkt	Punto
+# Pitch
+area.full	Whole pitch	الملعب كاملاً	Campo entero	Campo inteiro	Terrain entier	Ganzes Feld	Campo intero
+area.left	Left half	النصف الأيسر	Mitad izquierda	Metade esquerda	Moitié gauche	Linke Hälfte	Metà sinistra
+area.right	Right half	النصف الأيمن	Mitad derecha	Metade direita	Moitié droite	Rechte Hälfte	Metà destra
+area.left3	Left third	الثلث الأيسر	Tercio izquierdo	Terço esquerdo	Tiers gauche	Linkes Drittel	Terzo sinistro
+area.mid3	Middle third	الثلث الأوسط	Tercio central	Terço central	Tiers central	Mittleres Drittel	Terzo centrale
+area.right3	Right third	الثلث الأيمن	Tercio derecho	Terço direito	Tiers droit	Rechtes Drittel	Terzo destro
+mow.plain	Plain	سادة	Liso	Lisa	Uni	Einfarbig	Tinta unita
+mow.stripes	Stripes	خطوط	Franjas	Faixas	Bandes	Streifen	Strisce
+mow.checks	Checks	مربعات	Cuadros	Xadrez	Damier	Karos	Scacchi
+mow.rings	Rings	حلقات	Anillos	Anéis	Cercles	Ringe	Anelli
+token.disc	Discs	أقراص	Fichas	Discos	Pions	Scheiben	Dischi
+token.shirt	Shirts	قمصان	Camisetas	Camisolas	Maillots	Trikots	Maglie
+token.body	Players from above	لاعبون من الأعلى	Jugadores desde arriba	Jogadores vistos de cima	Joueurs vus de dessus	Spieler von oben	Giocatori dall'alto
+venue.open	Open field	ميدان مفتوح	Campo abierto	Campo aberto	Plein air	Freies Feld	Campo aperto
+venue.park	Park	حديقة	Parque	Parque	Parc	Park	Parco
+venue.stadium	Stadium	استاد	Estadio	Estádio	Stade	Stadion	Stadio
+venue.hall	Sports hall	صالة رياضية	Pabellón	Pavilhão	Gymnase	Sporthalle	Palazzetto
+# Cameras
+cam.title	Camera	الكاميرا	Cámara	Câmara	Caméra	Kamera	Telecamera
+cam.tactical	Tactical	تكتيكية	Táctica	Tática	Tactique	Taktisch	Tattica
+cam.broadcast	TV broadcast	نقل تلفزيوني	Televisión	Transmissão TV	Télévision	Fernsehkamera	Televisiva
+cam.behindleft	Behind the left goal	خلف المرمى الأيسر	Detrás de la portería izquierda	Atrás da baliza esquerda	Derrière le but gauche	Hinter dem linken Tor	Dietro la porta sinistra
+cam.behindright	Behind the right goal	خلف المرمى الأيمن	Detrás de la portería derecha	Atrás da baliza direita	Derrière le but droit	Hinter dem rechten Tor	Dietro la porta destra
+cam.corner	From the corner	من الزاوية	Desde la esquina	Do canto	Depuis le coin	Aus der Ecke	Dall'angolo
+cam.top	From above	من الأعلى	Desde arriba	De cima	Vue de dessus	Von oben	Dall'alto
+cam.player	Through the player's eyes	بعيني اللاعب	Con los ojos del jugador	Pelos olhos do jogador	Avec les yeux du joueur	Mit den Augen des Spielers	Con gli occhi del giocatore
+cam.player_hint	Select a player first	اختر لاعباً أولاً	Selecciona antes un jugador	Selecione primeiro um jogador	Sélectionnez d'abord un joueur	Zuerst einen Spieler auswählen	Seleziona prima un giocatore
+# Teams
+kit.shirt	Shirt	القميص	Camiseta	Camisola	Maillot	Trikot	Maglia
+kit.trim	Trim	التفاصيل	Detalle	Detalhe	Détail	Akzent	Dettaglio
+kit.shorts	Shorts	السروال	Pantalón	Calções	Short	Hose	Pantaloncini
+kit.socks	Socks	الجوارب	Medias	Meias	Chaussettes	Stutzen	Calzettoni
+kit.plain	Plain	سادة	Lisa	Lisa	Uni	Einfarbig	Tinta unita
+kit.stripes	Stripes	خطوط طولية	Rayas	Riscas	Rayures	Längsstreifen	Strisce
+kit.hoops	Hoops	خطوط عرضية	Franjas	Listras horizontais	Cerceaux	Querstreifen	Fasce orizzontali
+kit.halves	Halves	نصفان	Mitades	Metades	Moitiés	Halbiert	Bipartita
+kit.sash	Sash	وشاح مائل	Banda cruzada	Faixa diagonal	Écharpe	Schärpe	Banda diagonale
+hair.short	Short	قصير	Corto	Curto	Court	Kurz	Corti
+hair.bald	Bald	أصلع	Calvo	Careca	Chauve	Glatze	Calvo
+hair.long	Long	طويل	Largo	Comprido	Long	Lang	Lunghi
+hair.tied	Tied back	مربوط	Recogido	Apanhado	Attaché	Zusammengebunden	Raccolti
+hair.hijab	Hijab	حجاب	Hiyab	Hijab	Hijab	Hidschab	Hijab
+team.home	Home	الفريق المضيف	Local	Casa	Domicile	Heim	Casa
+team.away	Away	الفريق الضيف	Visitante	Fora	Extérieur	Gast	Ospiti
+team.home_name	Home team	الفريق المضيف	Equipo local	Equipa da casa	Équipe à domicile	Heimmannschaft	Squadra di casa
+team.away_name	Away team	الفريق الضيف	Equipo visitante	Equipa visitante	Équipe à l'extérieur	Gastmannschaft	Squadra ospite
+team.coach	Coach	المدرب	Entrenador	Treinador	Entraîneur	Trainer	Allenatore
+team.kit	Kit	الزي	Equipación	Equipamento	Tenue	Spielkleidung	Divisa
+team.outfield	Outfield players	لاعبو الميدان	Jugadores de campo	Jogadores de campo	Joueurs de champ	Feldspieler	Giocatori di movimento
+team.logo	Team badge (right-click to remove)	شعار الفريق (انقر بالزر الأيمن للإزالة)	Escudo (clic derecho para quitarlo)	Emblema (clique direito para remover)	Écusson (clic droit pour l'enlever)	Vereinswappen (Rechtsklick entfernt es)	Stemma (clic destro per toglierlo)
+team.favourites	Saved teams	الفرق المحفوظة	Equipos guardados	Equipas guardadas	Équipes enregistrées	Gespeicherte Mannschaften	Squadre salvate
+team.save_favourite	Save this team	احفظ هذا الفريق	Guardar este equipo	Guardar esta equipa	Enregistrer cette équipe	Diese Mannschaft speichern	Salva questa squadra
+team.load_hint	Click to use it here. Right-click to delete it.	انقر لاستخدامه هنا، وبالزر الأيمن لحذفه.	Haz clic para usarlo aquí. Clic derecho para borrarlo.	Clique para usar aqui. Clique direito para apagar.	Cliquez pour l'utiliser ici. Clic droit pour la supprimer.	Klicken, um sie hier zu verwenden. Rechtsklick löscht sie.	Fai clic per usarla qui. Clic destro per eliminarla.
+team.squad	Squad	قائمة اللاعبين	Plantilla	Plantel	Effectif	Kader	Rosa
+member.number	Number	الرقم	Número	Número	Numéro	Nummer	Numero
+member.name	Name	الاسم	Nombre	Nome	Nom	Name	Nome
+member.position	Position	المركز	Posición	Posição	Poste	Position	Ruolo
+member.photo	Player photo (right-click to remove)	صورة اللاعب (انقر بالزر الأيمن للإزالة)	Foto del jugador (clic derecho para quitarla)	Foto do jogador (clique direito para remover)	Photo du joueur (clic droit pour l'enlever)	Spielerfoto (Rechtsklick entfernt es)	Foto del giocatore (clic destro per toglierla)
+member.skin	Skin colour	لون البشرة	Color de piel	Cor da pele	Couleur de peau	Hautfarbe	Colore della pelle
+member.hair_color	Hair colour	لون الشعر	Color del pelo	Cor do cabelo	Couleur des cheveux	Haarfarbe	Colore dei capelli
+member.height	Height	الطول	Altura	Altura	Taille	Größe	Altezza
+member.add	Add player	أضف لاعباً	Añadir jugador	Adicionar jogador	Ajouter un joueur	Spieler hinzufügen	Aggiungi giocatore
+member.paste	Add these players	أضف هؤلاء اللاعبين	Añadir estos jugadores	Adicionar estes jogadores	Ajouter ces joueurs	Diese Spieler hinzufügen	Aggiungi questi giocatori
+member.paste_hint	Paste a list, one player per line: number, name, position.	الصق قائمة، لاعب في كل سطر: الرقم ثم الاسم ثم المركز.	Pega una lista, un jugador por línea: número, nombre, posición.	Cole uma lista, um jogador por linha: número, nome, posição.	Collez une liste, un joueur par ligne : numéro, nom, poste.	Liste einfügen, ein Spieler pro Zeile: Nummer, Name, Position.	Incolla un elenco, un giocatore per riga: numero, nome, ruolo.
+# Sessions
+session.title	Training session	حصة تدريبية	Sesión de entrenamiento	Sessão de treino	Séance d'entraînement	Trainingseinheit	Seduta di allenamento
+session.new	New session	حصة جديدة	Nueva sesión	Nova sessão	Nouvelle séance	Neue Einheit	Nuova seduta
+session.empty	No sessions yet. Create one, then add blocks and attach your boards to them.	لا توجد حصص بعد. أنشئ حصة ثم أضف إليها تمارين وأرفق لوحاتك بها.	Aún no hay sesiones. Crea una, añade bloques y adjunta tus pizarras.	Ainda não há sessões. Crie uma, adicione blocos e anexe os seus quadros.	Aucune séance pour l'instant. Créez-en une, ajoutez des blocs et joignez-y vos tableaux.	Noch keine Einheiten. Lege eine an, füge Blöcke hinzu und hänge deine Tafeln an.	Ancora nessuna seduta. Creane una, aggiungi blocchi e allega le tue lavagne.
+session.print	Save as PDF	احفظ بصيغة PDF	Guardar en PDF	Guardar em PDF	Enregistrer en PDF	Als PDF speichern	Salva in PDF
+session.date	Date	التاريخ	Fecha	Data	Date	Datum	Data
+session.time	Time	الوقت	Hora	Hora	Heure	Uhrzeit	Ora
+session.place	Place	المكان	Lugar	Local	Lieu	Ort	Luogo
+session.players	Players	عدد اللاعبين	Jugadores	Jogadores	Joueurs	Spieler	Giocatori
+session.objective	Objective	الهدف	Objetivo	Objetivo	Objectif	Ziel	Obiettivo
+session.plan	Plan	الخطة	Plan	Plano	Programme	Ablauf	Programma
+session.match	Match details	تفاصيل المباراة	Datos del partido	Dados do jogo	Détails du match	Spieldaten	Dati della partita
+session.match_hint	These details appear on the match sheet, together with the badges on your players.	تظهر هذه التفاصيل في ورقة المباراة مع شارات اللاعبين.	Estos datos aparecen en la hoja de partido junto con las insignias de los jugadores.	Estes dados aparecem na ficha de jogo, com os símbolos dos jogadores.	Ces détails figurent sur la feuille de match, avec les badges des joueurs.	Diese Angaben stehen auf dem Spielbogen, zusammen mit den Abzeichen der Spieler.	Questi dati compaiono nella distinta, insieme ai simboli dei giocatori.
+session.competition	Competition	البطولة	Competición	Competição	Compétition	Wettbewerb	Competizione
+session.score	Score	النتيجة	Resultado	Resultado	Score	Ergebnis	Risultato
+block.title	Exercise	التمرين	Ejercicio	Exercício	Exercice	Übung	Esercizio
+block.board	Board	اللوحة	Pizarra	Quadro	Tableau	Tafel	Lavagna
+block.open_board	Open board	افتح اللوحة	Abrir pizarra	Abrir quadro	Ouvrir le tableau	Tafel öffnen	Apri lavagna
+block.description	Description	الوصف	Descripción	Descrição	Description	Beschreibung	Descrizione
+block.points	Coaching points	نقاط التدريب	Puntos clave	Pontos-chave	Points clés	Coachingpunkte	Punti chiave
+block.equipment	Equipment	الأدوات	Material	Material	Matériel	Material	Materiale
+block.add	Add exercise	أضف تمريناً	Añadir ejercicio	Adicionar exercício	Ajouter un exercice	Übung hinzufügen	Aggiungi esercizio
+# Example project
+sample.name	My team	فريقي	Mi equipo	A minha equipa	Mon équipe	Meine Mannschaft	La mia squadra
+sample.lineup	Line-ups	التشكيلتان	Alineaciones	Alinhamentos	Compositions	Aufstellungen	Formazioni
+sample.drill	Dribble and combine	راوغ ومرّر	Conducir y combinar	Conduzir e combinar	Conduire et combiner	Dribbeln und kombinieren	Conduci e combina
+sample.drill.notes	Slalom through the markers, play a one-two with the highlighted player and finish the run in the space.	تقدّم بالكرة بين العلامات، ثم تبادل التمرير مع اللاعب المميز وأكمل الجري في المساحة.	Eslalon entre las marcas, pared con el jugador resaltado y carrera final al espacio.	Slalom entre as marcas, tabela com o jogador destacado e corrida final para o espaço.	Slalom entre les coupelles, une-deux avec le joueur mis en avant, puis course dans l'espace.	Slalom durch die Teller, Doppelpass mit dem markierten Spieler und Lauf in den freien Raum.	Slalom tra i cinesini, uno-due con il giocatore evidenziato e corsa finale nello spazio.
+sample.zone	Working zone	منطقة العمل	Zona de trabajo	Zona de trabalho	Zone de travail	Übungszone	Zona di lavoro
+sample.session	Attacking down the wing	الهجوم من الجناح	Ataque por banda	Ataque pela ala	Attaquer sur l'aile	Angriff über außen	Attacco sulla fascia
+sample.objective	Create a chance from wide with a well-timed run.	صناعة فرصة من الجناح بجري في التوقيت الصحيح.	Crear ocasiones desde la banda con un desmarque a tiempo.	Criar oportunidades pela ala com uma desmarcação no momento certo.	Créer une occasion depuis l'aile grâce à une course au bon moment.	Über außen eine Chance mit gut getimtem Laufweg herausspielen.	Creare un'occasione dalla fascia con un inserimento a tempo.
+sample.equip	8 balls, 12 cones, bibs	8 كرات، 12 قمعاً، قمصان تدريب	8 balones, 12 conos, petos	8 bolas, 12 cones, coletes	8 ballons, 12 cônes, chasubles	8 Bälle, 12 Hütchen, Leibchen	8 palloni, 12 coni, casacche
+sample.b1	Warm-up in pairs	إحماء ثنائي	Calentamiento por parejas	Aquecimento em pares	Échauffement par deux	Aufwärmen zu zweit	Riscaldamento a coppie
+sample.b1.text	Pairs move and pass across the area, changing pace on the signal.	يتحرك كل لاعبين ويتبادلان التمرير في المنطقة مع تغيير السرعة عند الإشارة.	Las parejas se mueven y pasan por la zona y cambian de ritmo a la señal.	Os pares movem-se e passam pela área, mudando de ritmo ao sinal.	Les paires se déplacent et se passent le ballon, en changeant de rythme au signal.	Paare bewegen sich passend durch das Feld und wechseln auf Signal das Tempo.	Le coppie si muovono e passano nell'area, cambiando ritmo al segnale.
+sample.b1.points	Head up. Firm passes. Move after passing.	ارفع رأسك. مرّر بقوة. تحرّك بعد التمرير.	Cabeza arriba. Pases firmes. Moverse tras pasar.	Cabeça levantada. Passes firmes. Mover-se após o passe.	Tête levée. Passes appuyées. Bouger après la passe.	Kopf hoch. Feste Pässe. Nach dem Pass bewegen.	Testa alta. Passaggi decisi. Muoversi dopo il passaggio.
+sample.b2	Dribble and combine	راوغ ومرّر	Conducir y combinar	Conduzir e combinar	Conduire et combiner	Dribbeln und kombinieren	Conduci e combina
+sample.b2.points	Close control in the slalom. Look before the pass.	تحكم قريب بالكرة. انظر قبل التمرير.	Control cercano en el eslalon. Mirar antes de pasar.	Controlo próximo no slalom. Olhar antes do passe.	Ballon proche dans le slalom. Regarder avant la passe.	Enge Ballführung im Slalom. Vor dem Pass schauen.	Controllo stretto nello slalom. Guardare prima del passaggio.
+sample.b3	Match play	تطبيق مباراة	Situación de partido	Situação de jogo	Jeu réel	Spielform	Fase di gioco
+sample.b3.text	Play the move from the animated board, first without defenders, then at full speed.	نفّذ اللعبة من اللوحة المتحركة، أولاً دون مدافعين ثم بالسرعة الكاملة.	Repetir la jugada de la pizarra animada, primero sin defensas y luego a máxima velocidad.	Repetir a jogada do quadro animado, primeiro sem defesas e depois à velocidade máxima.	Jouer l'action du tableau animé, d'abord sans défenseurs, puis à pleine vitesse.	Den Spielzug der animierten Tafel spielen, erst ohne Verteidiger, dann in vollem Tempo.	Eseguire l'azione della lavagna animata, prima senza difensori, poi a piena velocità.
+sample.b3.points	Time the run. Attack the space, not the player.	اختر توقيت الجري. هاجم المساحة لا اللاعب.	Medir el desmarque. Atacar el espacio, no al jugador.	Escolher o momento da corrida. Atacar o espaço, não o jogador.	Choisir le moment de la course. Attaquer l'espace, pas le joueur.	Lauf timen. Den Raum angreifen, nicht den Gegner.	Tempo dell'inserimento. Attaccare lo spazio, non l'uomo.
+sample.move	Wide attack	هجوم من الجناح	Ataque por banda	Ataque pela ala	Attaque sur l'aile	Angriff über außen	Attacco sulla fascia
+sample.c0	Start in midfield	البداية من الوسط	Inicio en el centro	Início no meio-campo	Départ au milieu	Start im Mittelfeld	Inizio a centrocampo
+sample.c1	Pass out to the wing	تمريرة إلى الجناح	Pase a la banda	Passe para a ala	Passe sur l'aile	Pass nach außen	Passaggio sulla fascia
+sample.c2	Go past the defender while 9 bends the run	تجاوز المدافع بينما يلتف الرقم 9	Superar al defensa mientras el 9 curva su carrera	Passar o defesa enquanto o 9 curva a corrida	Dépasser le défenseur pendant que le 9 courbe sa course	Am Verteidiger vorbei, während die 9 den Bogen läuft	Superare il difensore mentre il 9 si inserisce in curva
+sample.c3	Ball inside and finish	كرة إلى الداخل ثم التسديد	Balón dentro y remate	Bola para dentro e remate	Ballon à l'intérieur et finition	Ball nach innen und Abschluss	Palla dentro e conclusione
+sample.rally	Serve and return	إرسال ورد	Saque y resto	Serviço e resposta	Service et retour	Aufschlag und Rückschlag	Servizio e risposta
+sample.r0	Serve	الإرسال	Saque	Serviço	Service	Aufschlag	Servizio
+sample.r1	Return from the back	رد من الخلف	Resto desde el fondo	Resposta do fundo	Retour du fond	Rückschlag von hinten	Risposta dal fondo
+sample.r2	Partner moves in	الزميل يتقدم	El compañero avanza	O parceiro avança	Le partenaire avance	Partner rückt vor	Il compagno avanza
+sample.r3	Cover the open space	تغطية المساحة الخالية	Cubrir el espacio libre	Cobrir o espaço livre	Couvrir l'espace libre	Freien Raum abdecken	Coprire lo spazio libero
+# Tools
+tool.select	Select and move	تحديد وتحريك	Seleccionar y mover	Selecionar e mover	Sélectionner et déplacer	Auswählen und bewegen	Seleziona e sposta
+tool.home	Home player	لاعب من الفريق المضيف	Jugador local	Jogador da casa	Joueur à domicile	Heimspieler	Giocatore di casa
+tool.away	Away player	لاعب من الفريق الضيف	Jugador visitante	Jogador visitante	Joueur à l'extérieur	Gastspieler	Giocatore ospite
+tool.ball	Ball	كرة	Balón	Bola	Ballon	Ball	Palla
+tool.item	Equipment	أدوات	Material	Material	Matériel	Material	Materiale
+tool.line	Straight arrow	سهم مستقيم	Flecha recta	Seta reta	Flèche droite	Gerader Pfeil	Freccia dritta
+tool.curve	Curved arrow	سهم منحنٍ	Flecha curva	Seta curva	Flèche courbe	Gebogener Pfeil	Freccia curva
+tool.pen	Freehand	رسم حر	Mano alzada	À mão livre	Main levée	Freihand	Mano libera
+tool.rect	Rectangle	مستطيل	Rectángulo	Retângulo	Rectangle	Rechteck	Rettangolo
+tool.ellipse	Ellipse	شكل بيضاوي	Elipse	Elipse	Ellipse	Ellipse	Ellisse
+tool.polygon	Free zone	منطقة حرة	Zona libre	Zona livre	Zone libre	Freie Zone	Zona libera
+tool.link	Connect players	ربط اللاعبين	Unir jugadores	Ligar jogadores	Relier des joueurs	Spieler verbinden	Collega giocatori
+tool.text	Text	نص	Texto	Texto	Texte	Text	Testo
+tool.picture	Picture	صورة	Imagen	Imagem	Image	Bild	Immagine
+# Selected objects
+obj.player	Player	لاعب	Jugador	Jogador	Joueur	Spieler	Giocatore
+obj.drawing	Drawing	رسم	Dibujo	Desenho	Dessin	Zeichnung	Disegno
+obj.many	{} selected	تم تحديد {}	{} seleccionados	{} selecionados	{} sélectionnés	{} ausgewählt	{} selezionati
+obj.text	Text	نص	Texto	Texto	Texte	Text	Testo
+obj.from_squad	From squad	من القائمة	De la plantilla	Do plantel	De l'effectif	Aus dem Kader	Dalla rosa
+obj.keeper	Goalkeeper kit	زي حارس المرمى	Equipación de portero	Equipamento de guarda-redes	Tenue de gardien	Torwartkleidung	Divisa da portiere
+obj.badges	Match badges	شارات المباراة	Insignias del partido	Símbolos do jogo	Badges de match	Spielabzeichen	Simboli partita
+obj.owner	Carried by {}	بحوزة {}	Lo lleva {}	Na posse de {}	Porté par {}	Am Fuß von {}	In possesso di {}
+obj.straight	Straight	مستقيم	Recta	Reta	Droite	Gerade	Dritta
+obj.curved	Curved	منحنٍ	Curva	Curva	Courbe	Gebogen	Curva
+obj.closed	Close the shape	إغلاق الشكل	Cerrar la figura	Fechar a forma	Fermer la forme	Form schließen	Chiudi la forma
+obj.background	Background	خلفية	Fondo	Fundo	Fond	Hintergrund	Sfondo
+obj.loft	Flight height	ارتفاع الكرة	Altura del vuelo	Altura do voo	Hauteur de vol	Flughöhe	Altezza del volo
+obj.bib	Bib	قميص تدريب	Peto	Colete	Chasuble	Leibchen	Casacca
+obj.wear_bib	Wears a bib	يرتدي قميص تدريب	Lleva peto	Usa colete	Porte une chasuble	Trägt ein Leibchen	Indossa la casacca
+obj.highlight	Spotlight	إبراز	Destacar	Destacar	Mettre en avant	Hervorheben	Evidenzia
+obj.trail	Trail while moving	أثر أثناء الحركة	Estela al moverse	Rasto ao mover	Traînée en mouvement	Spur beim Bewegen	Scia in movimento
+obj.in_frame	In this frame	في هذا الإطار	En este fotograma	Neste quadro	Dans cette étape	In diesem Schritt	In questo fotogramma
+obj.visible	Visible	ظاهر	Visible	Visível	Visible	Sichtbar	Visibile
+obj.action	Action	الحركة	Acción	Ação	Action	Aktion	Azione
+# General
+ui.menu	Menu	القائمة	Menú	Menu	Menu	Menü	Menu
+ui.new	New project	مشروع جديد	Nuevo proyecto	Novo projeto	Nouveau projet	Neues Projekt	Nuovo progetto
+ui.open	Open…	فتح…	Abrir…	Abrir…	Ouvrir…	Öffnen…	Apri…
+ui.save	Save	حفظ	Guardar	Guardar	Enregistrer	Speichern	Salva
+ui.saveas	Save as…	حفظ باسم…	Guardar como…	Guardar como…	Enregistrer sous…	Speichern unter…	Salva con nome…
+ui.saved	Saved	محفوظ	Guardado	Guardado	Enregistré	Gespeichert	Salvato
+ui.unsaved	Unsaved changes	تغييرات غير محفوظة	Cambios sin guardar	Alterações por guardar	Modifications non enregistrées	Nicht gespeicherte Änderungen	Modifiche non salvate
+ui.unsaved_title	Save your changes?	هل تريد حفظ التغييرات؟	¿Guardar los cambios?	Guardar as alterações?	Enregistrer les modifications ?	Änderungen speichern?	Salvare le modifiche?
+ui.unsaved_text	If you don't save, the changes to this project are lost.	إذا لم تحفظ، ستفقد التغييرات في هذا المشروع.	Si no guardas, se perderán los cambios de este proyecto.	Se não guardar, as alterações deste projeto perdem-se.	Sans enregistrement, les modifications de ce projet seront perdues.	Ohne Speichern gehen die Änderungen an diesem Projekt verloren.	Se non salvi, le modifiche a questo progetto andranno perse.
+ui.discard	Don't save	لا تحفظ	No guardar	Não guardar	Ne pas enregistrer	Nicht speichern	Non salvare
+ui.cancel	Cancel	إلغاء	Cancelar	Cancelar	Annuler	Abbrechen	Annulla
+ui.create	Create	إنشاء	Crear	Criar	Créer	Erstellen	Crea
+ui.done	Done	تم	Listo	Concluído	Terminé	Fertig	Fatto
+ui.none	None	بدون	Ninguna	Nenhum	Aucun	Keine	Nessuna
+ui.recent	Recent projects	المشاريع الأخيرة	Proyectos recientes	Projetos recentes	Projets récents	Zuletzt geöffnet	Progetti recenti
+ui.untitled	Untitled	بلا عنوان	Sin título	Sem título	Sans titre	Ohne Titel	Senza titolo
+ui.name	Name	الاسم	Nombre	Nome	Nom	Name	Nome
+ui.sport	Sport	الرياضة	Deporte	Desporto	Sport	Sportart	Sport
+ui.with_sample	Include the example boards	تضمين اللوحات النموذجية	Incluir pizarras de ejemplo	Incluir quadros de exemplo	Inclure les tableaux d'exemple	Beispieltafeln einfügen	Includi le lavagne di esempio
+ui.boards	Boards	اللوحات	Pizarras	Quadros	Tableaux	Tafeln	Lavagne
+ui.board	Board	لوحة	Pizarra	Quadro	Tableau	Tafel	Lavagna
+ui.teams	Teams	الفرق	Equipos	Equipas	Équipes	Mannschaften	Squadre
+ui.sessions	Sessions	الحصص	Sesiones	Sessões	Séances	Einheiten	Sedute
+ui.library	Library	المكتبة	Biblioteca	Biblioteca	Bibliothèque	Bibliothek	Raccolta
+ui.learn	Learn	تعلّم	Aprender	Aprender	Apprendre	Lernen	Impara
+ui.export	Export	تصدير	Exportar	Exportar	Exporter	Exportieren	Esporta
+ui.undo	Undo	تراجع	Deshacer	Anular	Annuler l'action	Rückgängig	Annulla azione
+ui.redo	Redo	إعادة	Rehacer	Refazer	Rétablir	Wiederholen	Ripeti
+ui.duplicate	Duplicate	تكرار	Duplicar	Duplicar	Dupliquer	Duplizieren	Duplica
+ui.delete	Delete	حذف	Eliminar	Eliminar	Supprimer	Löschen	Elimina
+ui.up	Move up	نقل لأعلى	Subir	Mover para cima	Monter	Nach oben	Sposta su
+ui.down	Move down	نقل لأسفل	Bajar	Mover para baixo	Descendre	Nach unten	Sposta giù
+ui.front	Bring to front	إلى الأمام	Traer al frente	Trazer para a frente	Mettre au premier plan	Nach vorn	Porta davanti
+ui.back	Send to back	إلى الخلف	Enviar al fondo	Enviar para trás	Mettre à l'arrière-plan	Nach hinten	Porta dietro
+ui.lock	Lock	قفل	Bloquear	Bloquear	Verrouiller	Sperren	Blocca
+ui.unlock	Unlock	فتح القفل	Desbloquear	Desbloquear	Déverrouiller	Entsperren	Sblocca
+ui.add_static	+ Still board	+ لوحة ثابتة	+ Pizarra fija	+ Quadro fixo	+ Tableau fixe	+ Standtafel	+ Lavagna fissa
+ui.add_animated	+ Animated board	+ لوحة متحركة	+ Pizarra animada	+ Quadro animado	+ Tableau animé	+ Animierte Tafel	+ Lavagna animata
+ui.make_animated	Animate this board	حرّك هذه اللوحة	Animar esta pizarra	Animar este quadro	Animer ce tableau	Diese Tafel animieren	Anima questa lavagna
+ui.pitch	Pitch	الملعب	Campo	Campo	Terrain	Spielfeld	Campo
+ui.area	Area	المنطقة	Zona	Zona	Zone	Ausschnitt	Zona
+ui.size	Size	الحجم	Tamaño	Tamanho	Taille	Größe	Dimensione
+ui.surface	Surface	السطح	Superficie	Superfície	Surface	Belag	Superficie
+ui.stripe	Second surface colour	لون السطح الثاني	Segundo color de superficie	Segunda cor da superfície	Deuxième couleur de surface	Zweite Belagfarbe	Secondo colore della superficie
+ui.colors	Colours	الألوان	Colores	Cores	Couleurs	Farben	Colori
+ui.lines	Lines	الخطوط	Líneas	Linhas	Lignes	Linien	Linee
+ui.border	Surroundings	المحيط	Alrededores	Área envolvente	Abords	Umgebung	Contorno
+ui.goals	Goals and nets	المرمى والشباك	Porterías y redes	Balizas e redes	Buts et filets	Tore und Netze	Porte e reti
+ui.grid	Zones grid	شبكة المناطق	Cuadrícula	Grelha de zonas	Grille de zones	Zonenraster	Griglia di zone
+ui.portrait	Upright pitch	ملعب عمودي	Campo vertical	Campo na vertical	Terrain vertical	Hochformat	Campo verticale
+ui.photo_board	Use a photo…	استخدم صورة…	Usar una foto…	Usar uma foto…	Utiliser une photo…	Foto verwenden…	Usa una foto…
+ui.photo_remove	Remove the photo	إزالة الصورة	Quitar la foto	Remover a foto	Retirer la photo	Foto entfernen	Rimuovi la foto
+ui.reset_pitch	Standard pitch	الملعب القياسي	Campo estándar	Campo padrão	Terrain standard	Standardfeld	Campo standard
+ui.lineups	Line-ups	التشكيلتان	Alineaciones	Alinhamentos	Compositions	Aufstellungen	Formazioni
+ui.formation	Formation	خطة اللعب	Formación	Formação	Formation	Formation	Modulo
+ui.look	Appearance	المظهر	Apariencia	Aparência	Apparence	Darstellung	Aspetto
+ui.numbers	Numbers	الأرقام	Números	Números	Numéros	Nummern	Numeri
+ui.names	Names	الأسماء	Nombres	Nomes	Noms	Namen	Nomi
+ui.facing	Body direction	اتجاه الجسم	Orientación del cuerpo	Orientação do corpo	Orientation du corps	Blickrichtung	Orientamento del corpo
+ui.shadows	Shadows	الظلال	Sombras	Sombras	Ombres	Schatten	Ombre
+ui.runs	Show paths between frames	إظهار المسارات بين الإطارات	Mostrar recorridos entre fotogramas	Mostrar trajetos entre quadros	Afficher les trajets entre étapes	Wege zwischen Schritten zeigen	Mostra i percorsi tra i fotogrammi
+ui.ease	Speed up and slow down naturally	تسارع وتباطؤ طبيعي	Acelerar y frenar con naturalidad	Acelerar e travar naturalmente	Accélérer et ralentir naturellement	Natürlich beschleunigen und bremsen	Accelera e rallenta in modo naturale
+ui.effects	Analysis effects	مؤثرات التحليل	Efectos de análisis	Efeitos de análise	Effets d'analyse	Analyseeffekte	Effetti di analisi
+ui.voronoi	Space controlled by each player	المساحة التي يسيطر عليها كل لاعب	Espacio que controla cada jugador	Espaço controlado por cada jogador	Espace contrôlé par chaque joueur	Raumkontrolle je Spieler	Spazio controllato da ogni giocatore
+ui.scene3d	3D scene	المشهد ثلاثي الأبعاد	Escena 3D	Cena 3D	Scène 3D	3D-Szene	Scena 3D
+ui.venue	Venue	المكان	Escenario	Recinto	Lieu	Schauplatz	Ambiente
+ui.blocky	Blocky players	لاعبون بأسلوب المكعبات	Jugadores de bloques	Jogadores em blocos	Joueurs en blocs	Klötzchen-Spieler	Giocatori a blocchi
+ui.snap	Snap to a grid (hold Shift to skip)	محاذاة إلى الشبكة (اضغط Shift للتجاوز)	Ajustar a la cuadrícula (Mayús para omitir)	Ajustar à grelha (Shift para ignorar)	Aligner sur la grille (Maj pour ignorer)	Am Raster ausrichten (Umschalt umgeht es)	Aggancia alla griglia (Maiusc per ignorare)
+ui.align	Line up	محاذاة	Alinear	Alinhar	Aligner	Ausrichten	Allinea
+ui.align_col	Same distance from goal	نفس البعد عن المرمى	Misma distancia a portería	Mesma distância à baliza	Même distance du but	Gleicher Abstand zum Tor	Stessa distanza dalla porta
+ui.align_row	Same distance from sideline	نفس البعد عن خط التماس	Misma distancia a la banda	Mesma distância à linha lateral	Même distance de la touche	Gleicher Abstand zur Seitenlinie	Stessa distanza dalla linea laterale
+ui.spread_x	Space evenly lengthwise	توزيع متساوٍ طولياً	Repartir a lo largo	Distribuir no comprimento	Répartir en longueur	Der Länge nach verteilen	Distribuisci in lunghezza
+ui.spread_y	Space evenly across	توزيع متساوٍ عرضياً	Repartir a lo ancho	Distribuir na largura	Répartir en largeur	Der Breite nach verteilen	Distribuisci in larghezza
+ui.width	Thickness	السماكة	Grosor	Espessura	Épaisseur	Stärke	Spessore
+ui.tip_start	Start	البداية	Inicio	Início	Début	Anfang	Inizio
+ui.tip_end	End	النهاية	Final	Fim	Fin	Ende	Fine
+ui.fill	Fill	تعبئة	Relleno	Preenchimento	Remplissage	Füllung	Riempimento
+ui.play	Play	تشغيل	Reproducir	Reproduzir	Lire	Abspielen	Riproduci
+ui.pause	Pause	إيقاف مؤقت	Pausar	Pausar	Pause	Pause	Pausa
+ui.loop	Repeat	تكرار التشغيل	Repetir	Repetir	Répéter	Wiederholen	Ripeti
+ui.fit	Show the whole pitch	عرض الملعب كاملاً	Ver todo el campo	Ver todo o campo	Voir tout le terrain	Ganzes Feld zeigen	Mostra tutto il campo
+ui.present	Present full screen	عرض بملء الشاشة	Presentar a pantalla completa	Apresentar em ecrã inteiro	Présenter en plein écran	Im Vollbild präsentieren	Presenta a schermo intero
+ui.present_end	Leave full screen	الخروج من ملء الشاشة	Salir de pantalla completa	Sair do ecrã inteiro	Quitter le plein écran	Vollbild verlassen	Esci da schermo intero
+ui.prev	Previous board	اللوحة السابقة	Pizarra anterior	Quadro anterior	Tableau précédent	Vorherige Tafel	Lavagna precedente
+ui.next	Next board	اللوحة التالية	Pizarra siguiente	Quadro seguinte	Tableau suivant	Nächste Tafel	Lavagna successiva
+# Timeline
+frame.add	Add frame	أضف إطاراً	Añadir fotograma	Adicionar quadro	Ajouter une étape	Schritt hinzufügen	Aggiungi fotogramma
+frame.delete	Delete this frame	احذف هذا الإطار	Eliminar este fotograma	Eliminar este quadro	Supprimer cette étape	Diesen Schritt löschen	Elimina questo fotogramma
+frame.travel	Seconds to reach this frame	الثواني للوصول إلى هذا الإطار	Segundos hasta este fotograma	Segundos até este quadro	Secondes pour atteindre cette étape	Sekunden bis zu diesem Schritt	Secondi per arrivare a questo fotogramma
+frame.hold	Seconds to wait on this frame	ثواني الانتظار في هذا الإطار	Segundos de espera en este fotograma	Segundos de espera neste quadro	Secondes d'attente sur cette étape	Sekunden Pause bei diesem Schritt	Secondi di sosta su questo fotogramma
+frame.caption	Caption for this frame	تعليق هذا الإطار	Texto de este fotograma	Legenda deste quadro	Légende de cette étape	Text zu diesem Schritt	Didascalia di questo fotogramma
+frame.move	Previous or next frame	الإطار السابق أو التالي	Fotograma anterior o siguiente	Quadro anterior ou seguinte	Étape précédente ou suivante	Vorheriger oder nächster Schritt	Fotogramma precedente o successivo
+# Export
+exp.png	PNG picture	صورة PNG	Imagen PNG	Imagem PNG	Image PNG	PNG-Bild	Immagine PNG
+exp.mp4	MP4 video	فيديو MP4	Vídeo MP4	Vídeo MP4	Vidéo MP4	MP4-Video	Video MP4
+exp.gif	GIF animation	صورة متحركة GIF	Animación GIF	Animação GIF	Animation GIF	GIF-Animation	Animazione GIF
+exp.pdf_boards	PDF boards	لوحات PDF	Pizarras en PDF	Quadros em PDF	Tableaux en PDF	Tafeln als PDF	Lavagne in PDF
+exp.pdf_session	PDF session	حصة PDF	Sesión en PDF	Sessão em PDF	Séance en PDF	Einheit als PDF	Seduta in PDF
+exp.pdf_match	PDF match sheet	ورقة مباراة PDF	Hoja de partido en PDF	Ficha de jogo em PDF	Feuille de match en PDF	Spielbogen als PDF	Distinta in PDF
+exp.pdf_squad	PDF squad list	قائمة لاعبين PDF	Plantilla en PDF	Plantel em PDF	Effectif en PDF	Kaderliste als PDF	Rosa in PDF
+exp.wide	wide	عريض	panorámico	panorâmico	paysage	Querformat	panoramico
+exp.square	square	مربع	cuadrado	quadrado	carré	quadratisch	quadrato
+exp.story	phone, upright	هاتف، عمودي	móvil, vertical	telemóvel, vertical	téléphone, vertical	Handy, hochkant	telefono, verticale
+exp.small	small, for chat	صغير للمحادثات	pequeño, para chat	pequeno, para chat	petit, pour messagerie	klein, für Chats	piccolo, per chat
+exp.view	View	العرض	Vista	Vista	Vue	Ansicht	Vista
+exp.fps	Frames per second	إطارات في الثانية	Imágenes por segundo	Imagens por segundo	Images par seconde	Bilder pro Sekunde	Immagini al secondo
+exp.captions	Include captions	تضمين التعليقات	Incluir textos	Incluir legendas	Inclure les légendes	Texte einblenden	Includi le didascalie
+exp.all_boards	All boards	كل اللوحات	Todas las pizarras	Todos os quadros	Tous les tableaux	Alle Tafeln	Tutte le lavagne
+exp.this_board	This board	هذه اللوحة	Esta pizarra	Este quadro	Ce tableau	Diese Tafel	Questa lavagna
+exp.gif_hint	A small size keeps the GIF light. MP4 looks better for long moves.	الحجم الصغير يبقي ملف GIF خفيفاً، و MP4 أفضل للحركات الطويلة.	Un tamaño pequeño mantiene ligero el GIF. MP4 se ve mejor en jugadas largas.	Um tamanho pequeno mantém o GIF leve. O MP4 é melhor para jogadas longas.	Une petite taille garde le GIF léger. Le MP4 convient mieux aux longues actions.	Eine kleine Größe hält das GIF klein. MP4 sieht bei langen Spielzügen besser aus.	Una dimensione piccola mantiene leggera la GIF. MP4 è migliore per azioni lunghe.
+exp.working	Exporting…	جارٍ التصدير…	Exportando…	A exportar…	Exportation…	Wird exportiert…	Esportazione…
+# Library
+lib.text	Add a folder to see every project in it. Choose a folder that Google Drive, OneDrive or Dropbox keeps in sync to share a library with your staff.	أضف مجلداً لترى كل المشاريع فيه. اختر مجلداً تتم مزامنته عبر Google Drive أو OneDrive أو Dropbox لمشاركة المكتبة مع طاقمك.	Añade una carpeta para ver todos sus proyectos. Elige una que sincronicen Google Drive, OneDrive o Dropbox para compartir la biblioteca con tu equipo técnico.	Adicione uma pasta para ver todos os seus projetos. Escolha uma sincronizada pelo Google Drive, OneDrive ou Dropbox para partilhar a biblioteca com a equipa técnica.	Ajoutez un dossier pour voir tous ses projets. Choisissez un dossier synchronisé par Google Drive, OneDrive ou Dropbox pour partager la bibliothèque avec votre staff.	Füge einen Ordner hinzu, um alle Projekte darin zu sehen. Mit einem Ordner, den Google Drive, OneDrive oder Dropbox abgleicht, teilst du die Bibliothek mit deinem Team.	Aggiungi una cartella per vedere tutti i suoi progetti. Scegline una sincronizzata da Google Drive, OneDrive o Dropbox per condividere la raccolta con lo staff.
+lib.web	The library needs the desktop app, because a browser cannot read your folders.	تحتاج المكتبة إلى تطبيق سطح المكتب لأن المتصفح لا يستطيع قراءة مجلداتك.	La biblioteca necesita la aplicación de escritorio, porque el navegador no puede leer tus carpetas.	A biblioteca precisa da aplicação de secretária, porque o navegador não lê as suas pastas.	La bibliothèque nécessite l'application de bureau, car un navigateur ne peut pas lire vos dossiers.	Die Bibliothek braucht die Desktop-App, weil ein Browser deine Ordner nicht lesen kann.	La raccolta richiede l'app desktop, perché un browser non può leggere le tue cartelle.
+lib.add	Add folder	أضف مجلداً	Añadir carpeta	Adicionar pasta	Ajouter un dossier	Ordner hinzufügen	Aggiungi cartella
+lib.forget	Remove from the list (files stay)	إزالة من القائمة (تبقى الملفات)	Quitar de la lista (los archivos se quedan)	Remover da lista (os ficheiros ficam)	Retirer de la liste (les fichiers restent)	Aus der Liste entfernen (Dateien bleiben)	Togli dall'elenco (i file restano)
+lib.refresh	Refresh	تحديث	Actualizar	Atualizar	Actualiser	Aktualisieren	Aggiorna
+lib.copy_here	Save a copy to the first folder	احفظ نسخة في المجلد الأول	Guardar una copia en la primera carpeta	Guardar uma cópia na primeira pasta	Enregistrer une copie dans le premier dossier	Kopie im ersten Ordner speichern	Salva una copia nella prima cartella
+lib.search	Search by name, sport, board or tag	ابحث بالاسم أو الرياضة أو اللوحة أو الوسم	Buscar por nombre, deporte, pizarra o etiqueta	Procurar por nome, desporto, quadro ou etiqueta	Rechercher par nom, sport, tableau ou étiquette	Nach Name, Sportart, Tafel oder Schlagwort suchen	Cerca per nome, sport, lavagna o etichetta
+lib.tags	Tags of the open project	وسوم المشروع المفتوح	Etiquetas del proyecto abierto	Etiquetas do projeto aberto	Étiquettes du projet ouvert	Schlagwörter des offenen Projekts	Etichette del progetto aperto
+lib.empty	No folder added yet.	لم يُضف أي مجلد بعد.	Aún no hay carpetas.	Ainda não há pastas.	Aucun dossier ajouté.	Noch kein Ordner hinzugefügt.	Nessuna cartella aggiunta.
+lib.none	No project found.	لم يُعثر على أي مشروع.	No se encontró ningún proyecto.	Nenhum projeto encontrado.	Aucun projet trouvé.	Kein Projekt gefunden.	Nessun progetto trovato.
+# Settings
+set.title	Settings	الإعدادات	Ajustes	Definições	Réglages	Einstellungen	Impostazioni
+set.language	Language	اللغة	Idioma	Idioma	Langue	Sprache	Lingua
+set.theme	Theme	المظهر	Tema	Tema	Thème	Design	Tema
+set.light	Light	فاتح	Claro	Claro	Clair	Hell	Chiaro
+set.dark	Dark	داكن	Oscuro	Escuro	Sombre	Dunkel	Scuro
+set.author	Your name, saved in new projects	اسمك، يُحفظ في المشاريع الجديدة	Tu nombre, se guarda en los proyectos nuevos	O seu nome, guardado nos novos projetos	Votre nom, enregistré dans les nouveaux projets	Dein Name, wird in neuen Projekten gespeichert	Il tuo nome, salvato nei nuovi progetti
+set.auto_update	Download new versions automatically	تنزيل الإصدارات الجديدة تلقائياً	Descargar versiones nuevas automáticamente	Transferir novas versões automaticamente	Télécharger automatiquement les nouvelles versions	Neue Versionen automatisch laden	Scarica automaticamente le nuove versioni
+set.check	Check for updates	البحث عن تحديثات	Buscar actualizaciones	Procurar atualizações	Rechercher des mises à jour	Nach Updates suchen	Cerca aggiornamenti
+# Messages
+msg.saved	Saved	تم الحفظ	Guardado	Guardado	Enregistré	Gespeichert	Salvato
+msg.exported	Exported: {}	تم التصدير: {}	Exportado: {}	Exportado: {}	Exporté : {}	Exportiert: {}	Esportato: {}
+msg.failed	That did not work: {}	لم ينجح ذلك: {}	No ha funcionado: {}	Não funcionou: {}	Cela n'a pas fonctionné : {}	Das hat nicht geklappt: {}	Non ha funzionato: {}
+msg.damaged	This file is damaged or is not a Tactical Board project: {}	هذا الملف تالف أو ليس مشروع Tactical Board: {}	El archivo está dañado o no es un proyecto de Tactical Board: {}	O ficheiro está danificado ou não é um projeto Tactical Board: {}	Ce fichier est endommagé ou n'est pas un projet Tactical Board : {}	Die Datei ist beschädigt oder kein Tactical-Board-Projekt: {}	Il file è danneggiato o non è un progetto Tactical Board: {}
+msg.newer	This project was made with a newer version. Update Tactical Board to open it.	أُنشئ هذا المشروع بإصدار أحدث. حدّث Tactical Board لفتحه.	Este proyecto se creó con una versión más nueva. Actualiza Tactical Board para abrirlo.	Este projeto foi criado numa versão mais recente. Atualize o Tactical Board para o abrir.	Ce projet vient d'une version plus récente. Mettez Tactical Board à jour pour l'ouvrir.	Dieses Projekt stammt aus einer neueren Version. Aktualisiere Tactical Board, um es zu öffnen.	Questo progetto è stato creato con una versione più recente. Aggiorna Tactical Board per aprirlo.
+msg.recovered	Recovered your unsaved work from last time.	تمت استعادة عملك غير المحفوظ من المرة السابقة.	Se recuperó tu trabajo sin guardar de la última vez.	O trabalho por guardar da última vez foi recuperado.	Votre travail non enregistré a été récupéré.	Deine nicht gespeicherte Arbeit wurde wiederhergestellt.	Il lavoro non salvato dell'ultima volta è stato recuperato.
+msg.board_deleted	Board deleted. Undo brings it back.	حُذفت اللوحة. يمكنك التراجع لاستعادتها.	Pizarra eliminada. Deshacer la recupera.	Quadro eliminado. Anular recupera-o.	Tableau supprimé. Annuler le fait revenir.	Tafel gelöscht. Rückgängig holt sie zurück.	Lavagna eliminata. Annulla la ripristina.
+msg.checking	Checking…	جارٍ التحقق…	Buscando…	A verificar…	Vérification…	Suche läuft…	Controllo…
+msg.up_to_date	You have the newest version.	لديك أحدث إصدار.	Tienes la última versión.	Tem a versão mais recente.	Vous avez la dernière version.	Du hast die neueste Version.	Hai la versione più recente.
+msg.update_available	Version {} is available	الإصدار {} متاح	Versión {} disponible	Versão {} disponível	Version {} disponible	Version {} ist verfügbar	Versione {} disponibile
+msg.update_loading	Downloading version {}…	جارٍ تنزيل الإصدار {}…	Descargando la versión {}…	A transferir a versão {}…	Téléchargement de la version {}…	Version {} wird geladen…	Download della versione {}…
+msg.update_ready	Restart to use version {}	أعد التشغيل لاستخدام الإصدار {}	Reiniciar para usar la versión {}	Reiniciar para usar a versão {}	Redémarrer pour utiliser la version {}	Neu starten für Version {}	Riavvia per usare la versione {}
+msg.update_failed	Could not check for updates. Try again later.	تعذر البحث عن تحديثات. حاول لاحقاً.	No se pudieron buscar actualizaciones. Inténtalo más tarde.	Não foi possível procurar atualizações. Tente mais tarde.	Impossible de rechercher les mises à jour. Réessayez plus tard.	Updates konnten nicht gesucht werden. Versuche es später erneut.	Impossibile cercare aggiornamenti. Riprova più tardi.
+# Help
+help.docs	User guide	دليل المستخدم	Guía de usuario	Guia do utilizador	Guide d'utilisation	Benutzerhandbuch	Guida per l'utente
+help.about	About Tactical Board	حول Tactical Board	Acerca de Tactical Board	Acerca do Tactical Board	À propos de Tactical Board	Über Tactical Board	Informazioni su Tactical Board
+help.about_text	Free and open source, under the MIT licence.	مجاني ومفتوح المصدر برخصة MIT.	Gratuito y de código abierto, con licencia MIT.	Gratuito e de código aberto, com licença MIT.	Gratuit et open source, sous licence MIT.	Kostenlos und quelloffen, unter der MIT-Lizenz.	Gratuito e open source, con licenza MIT.
+help.version	Version {}	الإصدار {}	Versión {}	Versão {}	Version {}	Version {}	Versione {}
+help.keys	Keyboard shortcuts	اختصارات لوحة المفاتيح	Atajos de teclado	Atalhos de teclado	Raccourcis clavier	Tastenkürzel	Scorciatoie da tastiera
+help.shift	Perfect squares, circles and angles; add to a selection	مربعات ودوائر وزوايا مثالية؛ إضافة إلى التحديد	Cuadrados, círculos y ángulos perfectos; añadir a la selección	Quadrados, círculos e ângulos perfeitos; juntar à seleção	Carrés, cercles et angles parfaits ; ajouter à la sélection	Perfekte Quadrate, Kreise und Winkel; zur Auswahl hinzufügen	Quadrati, cerchi e angoli perfetti; aggiungi alla selezione
+help.player	Click the pitch to place players. Drag as you place one to turn them. Or start with a whole formation.	انقر على الملعب لوضع اللاعبين، واسحب أثناء الوضع لتدويرهم. أو ابدأ بتشكيلة كاملة.	Haz clic en el campo para colocar jugadores. Arrastra al colocar para girarlos. O empieza con una formación completa.	Clique no campo para colocar jogadores. Arraste ao colocar para os rodar. Ou comece com uma formação completa.	Cliquez sur le terrain pour placer des joueurs. Glissez pour les orienter. Ou partez d'une formation complète.	Klicke auf das Feld, um Spieler zu setzen. Ziehe dabei, um sie zu drehen. Oder beginne mit einer ganzen Formation.	Fai clic sul campo per inserire giocatori. Trascina per girarli. Oppure parti da un modulo completo.
+help.ball	Drop the ball on a player and that player carries it.	ضع الكرة على لاعب ليحملها معه.	Suelta el balón sobre un jugador y lo llevará consigo.	Largue a bola sobre um jogador e ele leva-a.	Déposez le ballon sur un joueur et il le conduit.	Lege den Ball auf einen Spieler, dann führt er ihn.	Lascia la palla su un giocatore e la porterà con sé.
+help.item	Choose a piece of equipment and click the pitch to place it.	اختر أداة ثم انقر على الملعب لوضعها.	Elige un material y haz clic en el campo para colocarlo.	Escolha um material e clique no campo para o colocar.	Choisissez un matériel et cliquez sur le terrain pour le placer.	Wähle ein Gerät und klicke auf das Feld, um es zu setzen.	Scegli un attrezzo e fai clic sul campo per inserirlo.
+help.draw	Drag on the pitch to draw. Hold Shift for perfect shapes.	اسحب على الملعب للرسم. اضغط Shift لأشكال مثالية.	Arrastra en el campo para dibujar. Mantén Mayús para formas perfectas.	Arraste no campo para desenhar. Mantenha Shift para formas perfeitas.	Glissez sur le terrain pour dessiner. Maintenez Maj pour des formes parfaites.	Ziehe auf dem Feld, um zu zeichnen. Halte Umschalt für perfekte Formen.	Trascina sul campo per disegnare. Tieni premuto Maiusc per forme perfette.
+help.pen	Draw freely. The line is smoothed when you let go.	ارسم بحرية، ويُنعّم الخط عند الإفلات.	Dibuja libremente. La línea se suaviza al soltar.	Desenhe livremente. A linha é suavizada ao soltar.	Dessinez librement. Le trait est lissé au relâchement.	Zeichne frei. Die Linie wird beim Loslassen geglättet.	Disegna liberamente. La linea viene levigata al rilascio.
+help.polygon	Click each corner. Click the first corner again, or press Enter, to finish.	انقر على كل زاوية، ثم انقر الأولى مجدداً أو اضغط Enter للإنهاء.	Haz clic en cada esquina. Para terminar, vuelve a la primera o pulsa Intro.	Clique em cada canto. Para terminar, volte ao primeiro ou prima Enter.	Cliquez sur chaque coin. Pour finir, recliquez sur le premier ou appuyez sur Entrée.	Klicke jede Ecke an. Zum Beenden die erste Ecke erneut anklicken oder Eingabe drücken.	Fai clic su ogni angolo. Per finire, torna al primo o premi Invio.
+help.link	Click players one after another, then press Enter. Click the first one again to make a closed shape. The line follows them as they move.	انقر على اللاعبين واحداً تلو الآخر ثم اضغط Enter. انقر الأول مجدداً لشكل مغلق. يتبعهم الخط أثناء الحركة.	Haz clic en los jugadores uno tras otro y pulsa Intro. Vuelve al primero para cerrar la figura. La línea los sigue al moverse.	Clique nos jogadores um a um e prima Enter. Volte ao primeiro para fechar a forma. A linha segue-os ao moverem-se.	Cliquez sur les joueurs l'un après l'autre, puis Entrée. Recliquez sur le premier pour fermer la forme. La ligne les suit.	Klicke Spieler nacheinander an und drücke Eingabe. Klicke den ersten erneut an, um die Form zu schließen. Die Linie folgt ihnen.	Fai clic sui giocatori uno dopo l'altro e premi Invio. Torna al primo per chiudere la forma. La linea li segue.
+help.text	Click where the text should go, then type it on the right.	انقر على مكان النص ثم اكتبه في اللوحة الجانبية.	Haz clic donde irá el texto y escríbelo en el panel lateral.	Clique onde o texto deve ficar e escreva-o no painel lateral.	Cliquez à l'endroit voulu, puis saisissez le texte dans le panneau latéral.	Klicke auf die gewünschte Stelle und tippe den Text im Seitenbereich ein.	Fai clic dove vuoi il testo e scrivilo nel pannello laterale.
+help.frame	Copies this frame. Then move the players to where they go next.	ينسخ هذا الإطار، ثم حرّك اللاعبين إلى مواقعهم التالية.	Copia este fotograma. Luego mueve a los jugadores a su siguiente posición.	Copia este quadro. Depois mova os jogadores para a posição seguinte.	Copie cette étape. Déplacez ensuite les joueurs vers leur prochaine position.	Kopiert diesen Schritt. Bewege danach die Spieler dorthin, wo sie hinlaufen.	Copia questo fotogramma. Poi sposta i giocatori nella posizione successiva.
+help.photo	Draw on a photo or a still from a match video.	ارسم على صورة أو لقطة من فيديو المباراة.	Dibuja sobre una foto o una captura del vídeo del partido.	Desenhe sobre uma foto ou imagem do vídeo do jogo.	Dessinez sur une photo ou une image de la vidéo du match.	Zeichne auf ein Foto oder ein Standbild aus dem Spielvideo.	Disegna su una foto o un fermo immagine della partita.
+help.voronoi	Colours every spot by the player who is closest to it.	يلوّن كل بقعة بحسب أقرب لاعب إليها.	Colorea cada punto según el jugador más cercano.	Colore cada ponto conforme o jogador mais próximo.	Colore chaque point selon le joueur le plus proche.	Färbt jede Stelle nach dem nächsten Spieler.	Colora ogni punto in base al giocatore più vicino.
+help.effects	Select a player to add a spotlight or a trail.	حدد لاعباً لإضافة إبراز أو أثر.	Selecciona un jugador para destacarlo o añadir una estela.	Selecione um jogador para o destacar ou juntar um rasto.	Sélectionnez un joueur pour le mettre en avant ou ajouter une traînée.	Wähle einen Spieler, um ihn hervorzuheben oder eine Spur zu zeigen.	Seleziona un giocatore per evidenziarlo o aggiungere una scia.
+# Tutorials
+tut.title	Learn Tactical Board	تعلّم Tactical Board	Aprende Tactical Board	Aprenda Tactical Board	Apprendre Tactical Board	Tactical Board lernen	Impara Tactical Board
+tut.intro	Eight short lessons. Try each one on the example boards; Undo brings everything back.	ثمانية دروس قصيرة. جرّب كل درس على اللوحات النموذجية، ويمكنك التراجع دائماً.	Ocho lecciones cortas. Prueba cada una en las pizarras de ejemplo; Deshacer lo recupera todo.	Oito lições curtas. Experimente cada uma nos quadros de exemplo; Anular recupera tudo.	Huit leçons courtes. Essayez-les sur les tableaux d'exemple ; Annuler rétablit tout.	Acht kurze Lektionen. Probiere sie auf den Beispieltafeln aus; Rückgängig stellt alles wieder her.	Otto brevi lezioni. Provale sulle lavagne di esempio; Annulla ripristina tutto.
+tut.start	Open the boards	افتح اللوحات	Abrir las pizarras	Abrir os quadros	Ouvrir les tableaux	Tafeln öffnen	Apri le lavagne
+tut.1	Set up your first board	جهّز لوحتك الأولى	Prepara tu primera pizarra	Prepare o seu primeiro quadro	Préparer votre premier tableau	Deine erste Tafel	Prepara la tua prima lavagna
+tut.1.steps	Open the menu and choose New project. Pick your sport and name the teams.\nWith nothing selected, the side panel shows Line-ups. Click a formation for each team.\nDrag a player to move them. Drag the round handle in front of a player to turn them.\nDrop the ball on a player, and the ball goes wherever that player goes.\nPress Ctrl S to save.	افتح القائمة واختر مشروعاً جديداً. اختر الرياضة وسمِّ الفريقين.\nعندما لا يكون شيء محدداً تعرض اللوحة الجانبية التشكيلتين. انقر على خطة لكل فريق.\nاسحب اللاعب لتحريكه، واسحب المقبض الدائري أمامه لتدويره.\nضع الكرة على لاعب لتنتقل معه أينما ذهب.\nاضغط Ctrl S للحفظ.	Abre el menú y elige Nuevo proyecto. Escoge tu deporte y nombra los equipos.\nSin nada seleccionado, el panel lateral muestra Alineaciones. Haz clic en una formación para cada equipo.\nArrastra un jugador para moverlo. Arrastra el tirador redondo que tiene delante para girarlo.\nSuelta el balón sobre un jugador y lo acompañará.\nPulsa Ctrl S para guardar.	Abra o menu e escolha Novo projeto. Escolha o desporto e dê nome às equipas.\nSem nada selecionado, o painel lateral mostra Alinhamentos. Clique numa formação para cada equipa.\nArraste um jogador para o mover. Arraste a pega redonda à sua frente para o rodar.\nLargue a bola sobre um jogador e ela acompanha-o.\nPrima Ctrl S para guardar.	Ouvrez le menu et choisissez Nouveau projet. Choisissez le sport et nommez les équipes.\nSans sélection, le panneau latéral affiche Compositions. Cliquez sur une formation pour chaque équipe.\nGlissez un joueur pour le déplacer. Glissez la poignée ronde devant lui pour l'orienter.\nDéposez le ballon sur un joueur : il le suivra partout.\nAppuyez sur Ctrl S pour enregistrer.	Öffne das Menü und wähle Neues Projekt. Wähle die Sportart und benenne die Mannschaften.\nIst nichts ausgewählt, zeigt der Seitenbereich Aufstellungen. Klicke für jede Mannschaft eine Formation an.\nZiehe einen Spieler, um ihn zu bewegen. Ziehe den runden Griff vor ihm, um ihn zu drehen.\nLege den Ball auf einen Spieler, dann bleibt er bei ihm.\nDrücke Strg S zum Speichern.	Apri il menu e scegli Nuovo progetto. Scegli lo sport e dai un nome alle squadre.\nSenza selezione, il pannello laterale mostra Formazioni. Fai clic su un modulo per ogni squadra.\nTrascina un giocatore per spostarlo. Trascina la maniglia rotonda davanti a lui per girarlo.\nLascia la palla su un giocatore e lo seguirà ovunque.\nPremi Ctrl S per salvare.
+tut.2	Draw runs, passes and zones	ارسم الجري والتمريرات والمناطق	Dibuja carreras, pases y zonas	Desenhe corridas, passes e zonas	Dessiner courses, passes et zones	Laufwege, Pässe und Zonen zeichnen	Disegna corse, passaggi e zone
+tut.2.steps	Pick the straight or curved arrow on the tool bar and drag on the pitch.\nChange the line in the side panel. Many coaches use solid for a pass, dashed for a run and wavy for a dribble.\nSelect an arrow and drag its white points to bend it.\nUse the rectangle, ellipse or free zone for areas. Hold Shift for perfect squares and circles.\nSelect a drawing and use the lock when you don't want to move it by accident.	اختر السهم المستقيم أو المنحني من شريط الأدوات واسحب على الملعب.\nغيّر شكل الخط من اللوحة الجانبية. يستخدم كثير من المدربين المتصل للتمرير والمتقطع للجري والمتموج للمراوغة.\nحدد السهم واسحب نقاطه البيضاء لثنيه.\nاستخدم المستطيل أو البيضاوي أو المنطقة الحرة لتحديد المساحات، واضغط Shift لمربعات ودوائر مثالية.\nحدد الرسم واستخدم القفل حتى لا تحركه بالخطأ.	Elige la flecha recta o curva en la barra y arrastra en el campo.\nCambia la línea en el panel lateral. Muchos entrenadores usan continua para el pase, discontinua para la carrera y ondulada para la conducción.\nSelecciona una flecha y arrastra sus puntos blancos para curvarla.\nUsa rectángulo, elipse o zona libre para marcar áreas. Mantén Mayús para cuadrados y círculos perfectos.\nSelecciona un dibujo y usa el candado para no moverlo sin querer.	Escolha a seta reta ou curva na barra e arraste no campo.\nMude a linha no painel lateral. Muitos treinadores usam contínua para o passe, tracejada para a corrida e ondulada para a condução.\nSelecione uma seta e arraste os pontos brancos para a curvar.\nUse retângulo, elipse ou zona livre para áreas. Mantenha Shift para quadrados e círculos perfeitos.\nSelecione um desenho e use o cadeado para não o mover por engano.	Choisissez la flèche droite ou courbe dans la barre et glissez sur le terrain.\nModifiez le trait dans le panneau latéral. Beaucoup d'entraîneurs utilisent un trait continu pour la passe, des tirets pour la course et l'ondulé pour la conduite.\nSélectionnez une flèche et glissez ses points blancs pour la courber.\nUtilisez rectangle, ellipse ou zone libre pour les espaces. Maintenez Maj pour des carrés et cercles parfaits.\nSélectionnez un dessin et verrouillez-le pour ne pas le déplacer par erreur.	Wähle den geraden oder gebogenen Pfeil in der Werkzeugleiste und ziehe auf dem Feld.\nÄndere die Linie im Seitenbereich. Viele Trainer nehmen durchgezogen für Pass, gestrichelt für Lauf und gewellt für Dribbling.\nWähle einen Pfeil und ziehe seine weißen Punkte, um ihn zu biegen.\nNutze Rechteck, Ellipse oder freie Zone für Räume. Halte Umschalt für perfekte Quadrate und Kreise.\nWähle eine Zeichnung und sperre sie, damit du sie nicht aus Versehen bewegst.	Scegli la freccia dritta o curva nella barra e trascina sul campo.\nCambia la linea nel pannello laterale. Molti allenatori usano la continua per il passaggio, la tratteggiata per la corsa e l'ondulata per la conduzione.\nSeleziona una freccia e trascina i punti bianchi per curvarla.\nUsa rettangolo, ellisse o zona libera per le aree. Tieni premuto Maiusc per quadrati e cerchi perfetti.\nSeleziona un disegno e usa il lucchetto per non spostarlo per sbaglio.
+tut.3	Animate a move	حرّك لعبة	Anima una jugada	Anime uma jogada	Animer une action	Einen Spielzug animieren	Anima un'azione
+tut.3.steps	Add an animated board and place the players where the move starts.\nPress Add frame under the pitch. Drag the players to where they go next.\nDrag the small dot in the middle of a path to make the run curve. Double-click a bend to remove it.\nTo pass, drag the ball onto another player in the next frame. Select the ball to set its flight height.\nSet the seconds for each frame, write a caption and press Space to play.	أضف لوحة متحركة وضع اللاعبين حيث تبدأ اللعبة.\nاضغط أضف إطاراً أسفل الملعب، ثم اسحب اللاعبين إلى مواقعهم التالية.\nاسحب النقطة الصغيرة في منتصف المسار لجعل الجري منحنياً، وانقر نقراً مزدوجاً على الانحناء لإزالته.\nللتمرير، اسحب الكرة إلى لاعب آخر في الإطار التالي. حدد الكرة لضبط ارتفاعها.\nحدد ثواني كل إطار واكتب تعليقاً ثم اضغط مفتاح المسافة للتشغيل.	Añade una pizarra animada y coloca a los jugadores donde empieza la jugada.\nPulsa Añadir fotograma bajo el campo. Arrastra a los jugadores a su siguiente posición.\nArrastra el punto pequeño del centro de un recorrido para curvarlo. Doble clic en una curva para quitarla.\nPara pasar, arrastra el balón a otro jugador en el siguiente fotograma. Selecciona el balón para ajustar la altura del vuelo.\nAjusta los segundos, escribe un texto y pulsa Espacio para reproducir.	Adicione um quadro animado e coloque os jogadores onde a jogada começa.\nPrima Adicionar quadro por baixo do campo. Arraste os jogadores para a posição seguinte.\nArraste o ponto pequeno a meio de um trajeto para o curvar. Duplo clique numa curva remove-a.\nPara passar, arraste a bola para outro jogador no quadro seguinte. Selecione a bola para definir a altura do voo.\nDefina os segundos, escreva uma legenda e prima Espaço para reproduzir.	Ajoutez un tableau animé et placez les joueurs au départ de l'action.\nCliquez sur Ajouter une étape sous le terrain. Glissez les joueurs vers leur prochaine position.\nGlissez le petit point au milieu d'un trajet pour le courber. Double-cliquez sur une courbe pour l'enlever.\nPour une passe, glissez le ballon sur un autre joueur à l'étape suivante. Sélectionnez le ballon pour régler sa hauteur.\nRéglez les secondes, écrivez une légende et appuyez sur Espace pour lire.	Füge eine animierte Tafel hinzu und stelle die Spieler an den Start des Spielzugs.\nKlicke unter dem Feld auf Schritt hinzufügen. Ziehe die Spieler dorthin, wo sie hinlaufen.\nZiehe den kleinen Punkt in der Mitte eines Weges, um ihn zu biegen. Ein Doppelklick entfernt die Biegung.\nFür einen Pass ziehst du den Ball im nächsten Schritt auf einen anderen Spieler. Wähle den Ball, um die Flughöhe einzustellen.\nStelle die Sekunden ein, schreibe einen Text und drücke die Leertaste.	Aggiungi una lavagna animata e metti i giocatori dove inizia l'azione.\nPremi Aggiungi fotogramma sotto il campo. Trascina i giocatori nella posizione successiva.\nTrascina il puntino a metà di un percorso per curvarlo. Doppio clic su una curva per toglierla.\nPer passare, trascina la palla su un altro giocatore nel fotogramma successivo. Seleziona la palla per regolare l'altezza.\nImposta i secondi, scrivi una didascalia e premi Spazio per riprodurre.
+tut.4	See it in 3D	شاهدها بالأبعاد الثلاثية	Míralo en 3D	Veja em 3D	Voir en 3D	In 3D ansehen	Guardala in 3D
+tut.4.steps	Click 3D above the pitch, or press 3.\nDrag empty ground to turn the view. Drag with the right button to slide it, and scroll to zoom.\nOpen Camera for ready-made views such as TV broadcast or behind the goal.\nSelect a player and choose Through the player's eyes to see what they see.\nWith nothing selected, open 3D scene in the side panel to choose the venue. Select a player to give them an action, such as a dive or a header.	انقر على 3D فوق الملعب أو اضغط 3.\nاسحب الأرض الخالية لتدوير المشهد، واسحب بالزر الأيمن لتحريكه، واستخدم العجلة للتكبير.\nافتح الكاميرا لزوايا جاهزة مثل النقل التلفزيوني أو خلف المرمى.\nحدد لاعباً واختر بعيني اللاعب لترى ما يراه.\nعندما لا يكون شيء محدداً افتح المشهد ثلاثي الأبعاد في اللوحة الجانبية لاختيار المكان. وحدد لاعباً لتعطيه حركة مثل الارتماء أو ضربة الرأس.	Haz clic en 3D sobre el campo o pulsa 3.\nArrastra el suelo vacío para girar la vista. Arrastra con el botón derecho para desplazarla y usa la rueda para acercar.\nAbre Cámara para vistas preparadas, como televisión o detrás de la portería.\nSelecciona un jugador y elige Con los ojos del jugador para ver lo que ve.\nSin nada seleccionado, abre Escena 3D en el panel lateral para elegir el escenario. Selecciona un jugador para darle una acción, como una estirada o un cabezazo.	Clique em 3D por cima do campo ou prima 3.\nArraste o chão vazio para rodar a vista. Arraste com o botão direito para a deslocar e use a roda para aproximar.\nAbra Câmara para vistas prontas, como transmissão TV ou atrás da baliza.\nSelecione um jogador e escolha Pelos olhos do jogador para ver o que ele vê.\nSem nada selecionado, abra Cena 3D no painel lateral para escolher o recinto. Selecione um jogador para lhe dar uma ação, como um mergulho ou cabeceamento.	Cliquez sur 3D au-dessus du terrain ou appuyez sur 3.\nGlissez le sol vide pour tourner la vue. Glissez avec le bouton droit pour la déplacer, et utilisez la molette pour zoomer.\nOuvrez Caméra pour des vues prêtes, comme la télévision ou derrière le but.\nSélectionnez un joueur et choisissez Avec les yeux du joueur pour voir ce qu'il voit.\nSans sélection, ouvrez Scène 3D dans le panneau latéral pour choisir le lieu. Sélectionnez un joueur pour lui donner une action, comme un plongeon ou une tête.	Klicke über dem Feld auf 3D oder drücke 3.\nZiehe freien Boden, um die Ansicht zu drehen. Mit der rechten Taste verschiebst du sie, mit dem Rad zoomst du.\nUnter Kamera findest du fertige Ansichten wie Fernsehkamera oder hinter dem Tor.\nWähle einen Spieler und dann Mit den Augen des Spielers, um zu sehen, was er sieht.\nIst nichts ausgewählt, wählst du unter 3D-Szene im Seitenbereich den Schauplatz. Wähle einen Spieler, um ihm eine Aktion wie Hechtsprung oder Kopfball zu geben.	Fai clic su 3D sopra il campo o premi 3.\nTrascina il terreno vuoto per ruotare la vista. Trascina con il tasto destro per spostarla e usa la rotella per lo zoom.\nApri Telecamera per viste pronte, come quella televisiva o dietro la porta.\nSeleziona un giocatore e scegli Con gli occhi del giocatore per vedere ciò che vede.\nSenza selezione, apri Scena 3D nel pannello laterale per scegliere l'ambiente. Seleziona un giocatore per dargli un'azione, come un tuffo o un colpo di testa.
+tut.5	Enter your teams	أدخل فرقك	Introduce tus equipos	Introduza as suas equipas	Saisir vos équipes	Deine Mannschaften eingeben	Inserisci le tue squadre
+tut.5.steps	Open Teams and choose Home or Away. Set the kit colours and pattern.\nClick the round picture to add the team badge.\nPaste your squad list at the bottom, one player per line.\nClick the picture beside a player to add a photo. Choose skin, hair and height for the 3D view.\nPress Save this team to use it again in any project.	افتح الفرق واختر المضيف أو الضيف. حدد ألوان الزي ونقشه.\nانقر على الصورة الدائرية لإضافة شعار الفريق.\nالصق قائمة اللاعبين في الأسفل، لاعب في كل سطر.\nانقر على الصورة بجانب اللاعب لإضافة صورته، واختر البشرة والشعر والطول للعرض ثلاثي الأبعاد.\nاضغط احفظ هذا الفريق لاستخدامه في أي مشروع.	Abre Equipos y elige local o visitante. Define los colores y el dibujo de la equipación.\nHaz clic en la imagen redonda para añadir el escudo.\nPega tu plantilla abajo, un jugador por línea.\nHaz clic en la imagen junto a un jugador para añadir su foto. Elige piel, pelo y altura para la vista 3D.\nPulsa Guardar este equipo para usarlo en cualquier proyecto.	Abra Equipas e escolha casa ou fora. Defina as cores e o padrão do equipamento.\nClique na imagem redonda para adicionar o emblema.\nCole o plantel em baixo, um jogador por linha.\nClique na imagem ao lado de um jogador para juntar a foto. Escolha pele, cabelo e altura para a vista 3D.\nPrima Guardar esta equipa para a usar em qualquer projeto.	Ouvrez Équipes et choisissez domicile ou extérieur. Réglez les couleurs et le motif de la tenue.\nCliquez sur l'image ronde pour ajouter l'écusson.\nCollez votre effectif en bas, un joueur par ligne.\nCliquez sur l'image d'un joueur pour ajouter sa photo. Choisissez peau, cheveux et taille pour la vue 3D.\nCliquez sur Enregistrer cette équipe pour la réutiliser dans tout projet.	Öffne Mannschaften und wähle Heim oder Gast. Stelle Farben und Muster der Kleidung ein.\nKlicke auf das runde Bild, um das Wappen hinzuzufügen.\nFüge unten deine Kaderliste ein, ein Spieler pro Zeile.\nKlicke auf das Bild neben einem Spieler für ein Foto. Wähle Haut, Haare und Größe für die 3D-Ansicht.\nMit Diese Mannschaft speichern nutzt du sie in jedem Projekt.	Apri Squadre e scegli casa o ospiti. Imposta colori e motivo della divisa.\nFai clic sull'immagine rotonda per aggiungere lo stemma.\nIncolla la rosa in basso, un giocatore per riga.\nFai clic sull'immagine accanto a un giocatore per aggiungere la foto. Scegli pelle, capelli e altezza per la vista 3D.\nPremi Salva questa squadra per usarla in qualsiasi progetto.
+tut.6	Plan a training session	خطّط لحصة تدريبية	Planifica un entrenamiento	Planeie um treino	Préparer une séance	Eine Trainingseinheit planen	Pianifica un allenamento
+tut.6.steps	Open Sessions and press New session. Fill in the date, place and objective.\nPress Add exercise for each part of the training and set its minutes. The bar shows how the time is split.\nChoose a board for each exercise; its picture is printed beside the text.\nWrite the coaching points your players should remember.\nPress Save as PDF to print the plan or send it to your staff.	افتح الحصص واضغط حصة جديدة. املأ التاريخ والمكان والهدف.\nاضغط أضف تمريناً لكل جزء من التدريب وحدد دقائقه. يوضح الشريط توزيع الوقت.\nاختر لوحة لكل تمرين لتُطبع صورتها بجانب النص.\nاكتب نقاط التدريب التي يجب أن يتذكرها اللاعبون.\nاضغط احفظ بصيغة PDF لطباعة الخطة أو إرسالها إلى طاقمك.	Abre Sesiones y pulsa Nueva sesión. Rellena fecha, lugar y objetivo.\nPulsa Añadir ejercicio para cada parte y ajusta sus minutos. La barra muestra el reparto del tiempo.\nElige una pizarra para cada ejercicio; su imagen se imprime junto al texto.\nEscribe los puntos clave que deben recordar los jugadores.\nPulsa Guardar en PDF para imprimir el plan o enviarlo a tu cuerpo técnico.	Abra Sessões e prima Nova sessão. Preencha data, local e objetivo.\nPrima Adicionar exercício para cada parte e defina os minutos. A barra mostra a divisão do tempo.\nEscolha um quadro para cada exercício; a imagem é impressa ao lado do texto.\nEscreva os pontos-chave que os jogadores devem recordar.\nPrima Guardar em PDF para imprimir o plano ou enviá-lo à equipa técnica.	Ouvrez Séances et cliquez sur Nouvelle séance. Indiquez date, lieu et objectif.\nCliquez sur Ajouter un exercice pour chaque partie et réglez les minutes. La barre montre la répartition du temps.\nChoisissez un tableau par exercice ; son image est imprimée à côté du texte.\nÉcrivez les points clés que les joueurs doivent retenir.\nCliquez sur Enregistrer en PDF pour imprimer le plan ou l'envoyer au staff.	Öffne Einheiten und klicke auf Neue Einheit. Trage Datum, Ort und Ziel ein.\nKlicke für jeden Teil auf Übung hinzufügen und stelle die Minuten ein. Der Balken zeigt die Zeitaufteilung.\nWähle für jede Übung eine Tafel; ihr Bild wird neben dem Text gedruckt.\nSchreibe die Coachingpunkte auf, die sich die Spieler merken sollen.\nMit Als PDF speichern druckst du den Plan oder schickst ihn an dein Team.	Apri Sedute e premi Nuova seduta. Inserisci data, luogo e obiettivo.\nPremi Aggiungi esercizio per ogni parte e imposta i minuti. La barra mostra come è diviso il tempo.\nScegli una lavagna per ogni esercizio; l'immagine viene stampata accanto al testo.\nScrivi i punti chiave che i giocatori devono ricordare.\nPremi Salva in PDF per stampare il piano o inviarlo allo staff.
+tut.7	Share pictures, video and PDF	شارك الصور والفيديو و PDF	Comparte imágenes, vídeo y PDF	Partilhe imagens, vídeo e PDF	Partager images, vidéo et PDF	Bilder, Video und PDF teilen	Condividi immagini, video e PDF
+tut.7.steps	Press Export and choose the format. Animated boards can become an MP4 video or a GIF.\nChoose the size: wide for a screen, square or upright for a phone.\nChoose 3D to export from the camera you set on the board.\nPress F5 to present full screen to your team, and draw live with the pen.\nTo share projects with other coaches, open Library and add a folder that Google Drive, OneDrive or Dropbox keeps in sync.	اضغط تصدير واختر الصيغة. يمكن تحويل اللوحات المتحركة إلى فيديو MP4 أو GIF.\nاختر الحجم: عريض للشاشة، ومربع أو عمودي للهاتف.\nاختر 3D للتصدير من الكاميرا التي ضبطتها على اللوحة.\nاضغط F5 للعرض بملء الشاشة أمام فريقك والرسم مباشرة بالقلم.\nلمشاركة المشاريع مع مدربين آخرين، افتح المكتبة وأضف مجلداً تتم مزامنته عبر Google Drive أو OneDrive أو Dropbox.	Pulsa Exportar y elige el formato. Las pizarras animadas pueden ser vídeo MP4 o GIF.\nElige el tamaño: panorámico para pantalla, cuadrado o vertical para móvil.\nElige 3D para exportar desde la cámara que pusiste en la pizarra.\nPulsa F5 para presentar a pantalla completa y dibujar en directo.\nPara compartir proyectos con otros entrenadores, abre Biblioteca y añade una carpeta que sincronicen Google Drive, OneDrive o Dropbox.	Prima Exportar e escolha o formato. Os quadros animados podem ser vídeo MP4 ou GIF.\nEscolha o tamanho: panorâmico para ecrã, quadrado ou vertical para telemóvel.\nEscolha 3D para exportar a partir da câmara definida no quadro.\nPrima F5 para apresentar em ecrã inteiro e desenhar ao vivo.\nPara partilhar projetos com outros treinadores, abra Biblioteca e adicione uma pasta sincronizada pelo Google Drive, OneDrive ou Dropbox.	Cliquez sur Exporter et choisissez le format. Un tableau animé peut devenir une vidéo MP4 ou un GIF.\nChoisissez la taille : paysage pour un écran, carré ou vertical pour un téléphone.\nChoisissez 3D pour exporter depuis la caméra réglée sur le tableau.\nAppuyez sur F5 pour présenter en plein écran et dessiner en direct.\nPour partager des projets avec d'autres entraîneurs, ouvrez Bibliothèque et ajoutez un dossier synchronisé par Google Drive, OneDrive ou Dropbox.	Klicke auf Exportieren und wähle das Format. Animierte Tafeln werden zu MP4-Video oder GIF.\nWähle die Größe: Querformat für den Bildschirm, quadratisch oder hochkant fürs Handy.\nWähle 3D, um mit der eingestellten Kamera zu exportieren.\nDrücke F5, um im Vollbild zu präsentieren und live zu zeichnen.\nUm Projekte mit anderen Trainern zu teilen, füge in der Bibliothek einen Ordner hinzu, den Google Drive, OneDrive oder Dropbox abgleicht.	Premi Esporta e scegli il formato. Le lavagne animate diventano video MP4 o GIF.\nScegli la dimensione: panoramica per lo schermo, quadrata o verticale per il telefono.\nScegli 3D per esportare dalla telecamera impostata sulla lavagna.\nPremi F5 per presentare a schermo intero e disegnare dal vivo.\nPer condividere progetti con altri allenatori, apri Raccolta e aggiungi una cartella sincronizzata da Google Drive, OneDrive o Dropbox.
+tut.8	Analyse a match	حلّل مباراة	Analiza un partido	Analise um jogo	Analyser un match	Ein Spiel analysieren	Analizza una partita
+tut.8.steps	With nothing selected, open Pitch in the side panel and press Use a photo to draw on a still from the match.\nUse Connect players to join a line of defenders; the shape moves with them in an animation.\nSelect a player and switch on Spotlight or Trail.\nOpen Analysis effects to colour the space each player controls.\nSelect a player to add badges for goals, cards and substitutions, then export the PDF match sheet.	عندما لا يكون شيء محدداً افتح الملعب في اللوحة الجانبية واضغط استخدم صورة للرسم على لقطة من المباراة.\nاستخدم ربط اللاعبين لوصل خط الدفاع، ويتحرك الشكل معهم في اللوحات المتحركة.\nحدد لاعباً وفعّل الإبراز أو الأثر.\nافتح مؤثرات التحليل لتلوين المساحة التي يسيطر عليها كل لاعب.\nحدد لاعباً لإضافة شارات الأهداف والبطاقات والتبديلات، ثم صدّر ورقة المباراة بصيغة PDF.	Sin nada seleccionado, abre Campo en el panel lateral y pulsa Usar una foto para dibujar sobre una captura del partido.\nUsa Unir jugadores para enlazar la línea defensiva; la figura se mueve con ellos en una animación.\nSelecciona un jugador y activa Destacar o Estela.\nAbre Efectos de análisis para colorear el espacio que controla cada jugador.\nSelecciona un jugador para añadir goles, tarjetas y cambios, y exporta la hoja de partido en PDF.	Sem nada selecionado, abra Campo no painel lateral e prima Usar uma foto para desenhar sobre uma imagem do jogo.\nUse Ligar jogadores para unir a linha defensiva; a forma move-se com eles numa animação.\nSelecione um jogador e ative Destacar ou Rasto.\nAbra Efeitos de análise para colorir o espaço que cada jogador controla.\nSelecione um jogador para juntar golos, cartões e substituições e exporte a ficha de jogo em PDF.	Sans sélection, ouvrez Terrain dans le panneau latéral et cliquez sur Utiliser une photo pour dessiner sur une image du match.\nUtilisez Relier des joueurs pour former la ligne de défense ; la forme les suit dans l'animation.\nSélectionnez un joueur et activez Mettre en avant ou Traînée.\nOuvrez Effets d'analyse pour colorer l'espace contrôlé par chaque joueur.\nSélectionnez un joueur pour ajouter buts, cartons et remplacements, puis exportez la feuille de match en PDF.	Ist nichts ausgewählt, öffne Spielfeld im Seitenbereich und klicke auf Foto verwenden, um auf ein Standbild zu zeichnen.\nMit Spieler verbinden verknüpfst du die Abwehrkette; die Form bewegt sich in der Animation mit.\nWähle einen Spieler und schalte Hervorheben oder Spur ein.\nUnter Analyseeffekte färbst du den Raum, den jeder Spieler kontrolliert.\nWähle einen Spieler, um Tore, Karten und Wechsel zu vermerken, und exportiere den Spielbogen als PDF.	Senza selezione, apri Campo nel pannello laterale e premi Usa una foto per disegnare su un fermo immagine.\nUsa Collega giocatori per unire la linea difensiva; la forma si muove con loro nell'animazione.\nSeleziona un giocatore e attiva Evidenzia o Scia.\nApri Effetti di analisi per colorare lo spazio controllato da ogni giocatore.\nSeleziona un giocatore per aggiungere gol, cartellini e cambi, poi esporta la distinta in PDF.
+frame.move_time	Move	حركة	Mover	Mover	Trajet	Weg	Corsa
+frame.wait_time	Wait	انتظار	Esperar	Esperar	Attente	Pause	Sosta

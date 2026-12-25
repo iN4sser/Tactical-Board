@@ -1,0 +1,54 @@
+# Push a tag such as v1.2.0 to publish a release. Installed copies then update themselves.
+name: Release
+on:
+  push:
+    tags: ["v*.*.*"]
+permissions:
+  contents: read
+jobs:
+  build:
+    strategy:
+      matrix:
+        include:
+          - { os: windows-latest, name: windows }
+          - { os: macos-latest, name: macos }
+          # The oldest supported runner, so that the program also starts on older distributions.
+          - { os: ubuntu-22.04, name: linux }
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - name: The tag must match the version in Cargo.toml
+        run: test "${GITHUB_REF_NAME#v}" = "$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -1)"
+      - if: matrix.name == 'macos'
+        run: rustup target add aarch64-apple-darwin x86_64-apple-darwin
+      - run: cargo test --locked --workspace
+      - run: bash packaging/package.sh ${{ matrix.name }}
+      - run: bash packaging/check.sh ${{ matrix.name }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.name }}
+          path: dist/tactical-board-*
+          if-no-files-found: error
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: files
+          merge-multiple: true
+      - run: cd files && sha256sum tactical-board-* > SHA256SUMS && cat SHA256SUMS
+      - name: Publish with the notes from CHANGELOG.md
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          awk -v v="## ${GITHUB_REF_NAME#v}" 'index($0, "## ") == 1 { on = index($0, v) == 1; next } on' CHANGELOG.md > notes.md
+          # A draft first: the updater must never see a release that has only some of its files.
+          gh release create "$GITHUB_REF_NAME" --draft --verify-tag --title "Tactical Board ${GITHUB_REF_NAME#v}" --notes-file notes.md files/*
+          gh release edit "$GITHUB_REF_NAME" --draft=false --latest

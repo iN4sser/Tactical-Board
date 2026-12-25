@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Tactical Board
+Comment=Multi-sport tactics board, animator and session planner
+Exec=tactical-board %f
+Icon=tactical-board
+Categories=Sports;Education;Graphics;
+Terminal=false

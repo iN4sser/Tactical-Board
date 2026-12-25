@@ -1,0 +1,17 @@
+# Changelog
+
+## 1.0.0
+
+The first release.
+
+- Still and animated boards for 16 sports, plus pitches of any size
+- 2D and 3D views, ready-made cameras and the view through a player's eyes
+- Curved runs, passes with height, captions and player actions
+- Arrows, free lines, zones, text, training equipment, photos and connected players
+- Spotlights, trails and space control
+- Squads with kits, photos and badges; saved teams
+- Session planner, match sheets and squad lists
+- Export to PNG, GIF, MP4 and PDF
+- Library of project folders that can be shared through any sync service
+- English, Arabic, Spanish, Portuguese, French, German and Italian
+- Automatic updates from GitHub Releases on Windows, macOS and Linux
