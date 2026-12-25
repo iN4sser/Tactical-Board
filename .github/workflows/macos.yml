@@ -1,0 +1,36 @@
+# Builds the macOS download and adds it to a published release.
+# If GitHub has no Mac free, run it again by hand: Actions > macOS download > Run workflow.
+name: macOS download
+on:
+  workflow_call:
+    inputs:
+      tag: { type: string, required: true }
+  workflow_dispatch:
+    inputs:
+      tag: { type: string, required: true, description: "Release to add it to, such as v1.0.1" }
+permissions:
+  contents: write
+jobs:
+  macos:
+    # Intel Macs have been much easier to get than Apple silicon ones. The app is built for both.
+    runs-on: macos-15-intel
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: ${{ inputs.tag }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.tag }}
+      - run: rustup target add aarch64-apple-darwin x86_64-apple-darwin
+      - uses: Swatinem/rust-cache@v2
+      - run: bash packaging/package.sh macos
+      - run: bash packaging/check.sh macos
+      - name: Add it to the release
+        run: |
+          cd dist
+          f=tactical-board-macos-universal.zip
+          gh release download "$TAG" --pattern SHA256SUMS --clobber
+          grep -v "$f" SHA256SUMS > sums || true
+          shasum -a 256 "$f" >> sums && mv sums SHA256SUMS && cat SHA256SUMS
+          gh release upload "$TAG" "$f" --clobber
+          gh release upload "$TAG" SHA256SUMS --clobber

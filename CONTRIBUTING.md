@@ -15,6 +15,7 @@ Read [how the code is organised](docs/architecture.md) first. Before you open a 
 ```
 cargo test --workspace
 cargo clippy --workspace --all-targets
+cargo check -p tactical-board --target wasm32-unknown-unknown
 ```
 
 Please do not copy code, artwork or text from other tactics software.

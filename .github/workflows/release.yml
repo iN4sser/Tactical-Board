@@ -1,6 +1,5 @@
 # Push a tag such as v1.2.0 to publish a release. Installed copies then update themselves.
-# Windows and Linux are published as soon as they pass. Macs on GitHub can take long to
-# become free, so the macOS download is added to the release when its build is done.
+# Windows and Linux are published as soon as they pass; macos.yml then adds the macOS download.
 name: Release
 on:
   push:
@@ -32,19 +31,6 @@ jobs:
           name: ${{ matrix.name }}
           path: dist/tactical-board-*
           if-no-files-found: error
-  macos:
-    runs-on: macos-15
-    steps:
-      - uses: actions/checkout@v4
-      - run: rustup target add aarch64-apple-darwin x86_64-apple-darwin
-      - uses: Swatinem/rust-cache@v2
-      - run: bash packaging/package.sh macos
-      - run: bash packaging/check.sh macos
-      - uses: actions/upload-artifact@v4
-        with:
-          name: macos
-          path: dist/tactical-board-*
-          if-no-files-found: error
   publish:
     needs: build
     runs-on: ubuntu-latest
@@ -66,20 +52,10 @@ jobs:
           # A draft first: the updater must never see a release that has only some of its files.
           gh release create "$GITHUB_REF_NAME" --draft --verify-tag --title "Tactical Board ${GITHUB_REF_NAME#v}" --notes-file notes.md files/*
           gh release edit "$GITHUB_REF_NAME" --draft=false --latest
-  add-macos:
-    needs: [publish, macos]
-    runs-on: ubuntu-latest
+  macos:
+    needs: publish
     permissions:
       contents: write
-    env:
-      GH_TOKEN: ${{ github.token }}
-      GH_REPO: ${{ github.repository }}
-    steps:
-      - uses: actions/download-artifact@v4
-        with:
-          name: macos
-      - run: |
-          gh release download "$GITHUB_REF_NAME" --pattern SHA256SUMS
-          sha256sum tactical-board-macos-universal.zip >> SHA256SUMS
-          gh release upload "$GITHUB_REF_NAME" tactical-board-macos-universal.zip
-          gh release upload "$GITHUB_REF_NAME" SHA256SUMS --clobber
+    uses: ./.github/workflows/macos.yml
+    with:
+      tag: ${{ github.ref_name }}

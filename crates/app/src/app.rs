@@ -1047,7 +1047,6 @@ impl App {
         ctx.request_repaint();
     }
 
-    #[cfg(not(target_arch = "wasm32"))]
     /// Drop an edit that has begun but has not been let go of yet.
     pub fn abandon_drag(&mut self) {
         if !matches!(self.drag, Drag::None | Drag::Poly(_) | Drag::Link(_)) {
@@ -1058,6 +1057,7 @@ impl App {
         }
     }
 
+    #[cfg(not(target_arch = "wasm32"))]
     fn autosave(&mut self) {
         if !self.dirty || self.shot.is_some() || self.autosaved.elapsed().as_secs() < 30 {
             return;
