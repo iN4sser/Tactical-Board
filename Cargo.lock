@@ -3202,7 +3202,7 @@ dependencies = [
 
 [[package]]
 name = "tactical-board"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "eframe",
  "flate2",
@@ -3226,7 +3226,7 @@ dependencies = [
 
 [[package]]
 name = "tactical-board-core"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "base64 0.22.1",
  "flate2",

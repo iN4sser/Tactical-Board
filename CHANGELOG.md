@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2
+
+- The guide link inside the app opens the website's new address, https://in4sser.github.io/Tactical-Board/
+- Automatic updates work again after the project was renamed on GitHub. Versions 1.0.0 and 1.0.1 only offer the download page, so please install this version by hand once
+
 ## 1.0.1
 
 - Touch screens: pinch to zoom and slide the board with two fingers, in 2D and 3D, without moving a player by accident
