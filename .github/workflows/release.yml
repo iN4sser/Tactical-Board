@@ -1,16 +1,35 @@
-# Push a tag such as v1.2.0 to publish a release. Installed copies then update themselves.
+# Publishes the version in Cargo.toml: Actions > Release > Run workflow, or push its tag, such as v1.2.0.
+# Installed copies then update themselves.
 # Windows and Linux are published as soon as they pass; macos.yml then adds the macOS download.
 name: Release
 on:
   push:
     tags: ["v*.*.*"]
+  workflow_dispatch:
 permissions:
   contents: read
 defaults:
   run:
     shell: bash
 jobs:
+  version:
+    runs-on: ubuntu-latest
+    outputs:
+      tag: ${{ steps.v.outputs.tag }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Find the version, and stop if it is not ready or already out
+        id: v
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          v=$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -1)
+          if [ "$GITHUB_REF_TYPE" = tag ]; then test "$GITHUB_REF_NAME" = "v$v"; else test "$GITHUB_REF_NAME" = main; fi
+          grep -qx "## $v" CHANGELOG.md
+          if gh release view "v$v" >/dev/null 2>&1; then echo "v$v is already published"; exit 1; fi
+          echo "tag=v$v" >> "$GITHUB_OUTPUT"
   build:
+    needs: version
     strategy:
       matrix:
         include:
@@ -20,8 +39,6 @@ jobs:
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
-      - name: The tag must match the version in Cargo.toml
-        run: test "${GITHUB_REF_NAME#v}" = "$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -1)"
       - uses: Swatinem/rust-cache@v2
       - run: cargo test --locked --workspace
       - run: bash packaging/package.sh ${{ matrix.name }}
@@ -32,7 +49,7 @@ jobs:
           path: dist/tactical-board-*
           if-no-files-found: error
   publish:
-    needs: build
+    needs: [version, build]
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -47,15 +64,16 @@ jobs:
       - name: Publish with the notes from CHANGELOG.md
         env:
           GH_TOKEN: ${{ github.token }}
+          TAG: ${{ needs.version.outputs.tag }}
         run: |
-          awk -v v="## ${GITHUB_REF_NAME#v}" 'index($0, "## ") == 1 { on = index($0, v) == 1; next } on' CHANGELOG.md > notes.md
+          awk -v v="## ${TAG#v}" 'index($0, "## ") == 1 { on = index($0, v) == 1; next } on' CHANGELOG.md > notes.md
           # A draft first: the updater must never see a release that has only some of its files.
-          gh release create "$GITHUB_REF_NAME" --draft --verify-tag --title "Tactical Board ${GITHUB_REF_NAME#v}" --notes-file notes.md files/*
-          gh release edit "$GITHUB_REF_NAME" --draft=false --latest
+          gh release create "$TAG" --draft --target "$GITHUB_SHA" --title "Tactical Board ${TAG#v}" --notes-file notes.md files/*
+          gh release edit "$TAG" --draft=false --latest
   macos:
-    needs: publish
+    needs: [version, publish]
     permissions:
       contents: write
     uses: ./.github/workflows/macos.yml
     with:
-      tag: ${{ github.ref_name }}
+      tag: ${{ needs.version.outputs.tag }}
