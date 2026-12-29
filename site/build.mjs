@@ -7,8 +7,8 @@ import { fileURLToPath } from 'node:url';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const out = path.join(root, 'dist/site');
-const SITE = 'https://in4sser.github.io/tactical-board/';
-const REPO = 'https://github.com/iN4sser/tactical-board';
+const SITE = 'https://in4sser.github.io/Tactical-Board/';
+const REPO = 'https://github.com/iN4sser/Tactical-Board';
 const LANGS = [['en', 'English'], ['ar', 'العربية'], ['es', 'Español'], ['pt', 'Português'], ['fr', 'Français'], ['de', 'Deutsch'], ['it', 'Italiano']];
 const FILES = {
   windows: ['Windows', 'tactical-board-windows-x64.zip', 'win'],

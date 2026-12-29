@@ -1,6 +1,6 @@
 # Reference
 
-New to the app? Start with the [illustrated guide](https://in4sser.github.io/tactical-board/learn/).
+New to the app? Start with the [illustrated guide](https://in4sser.github.io/Tactical-Board/learn/).
 
 ## Projects and boards
 
@@ -92,4 +92,4 @@ A `.tboard` file is JSON text. Positions are in metres from the centre of the pi
 
 **Linux shows no file dialogs.** Install `xdg-desktop-portal` and the portal for your desktop.
 
-**Something else.** [Open an issue](https://github.com/iN4sser/tactical-board/issues) with your system, the version from **About**, and what you did.
+**Something else.** [Open an issue](https://github.com/iN4sser/Tactical-Board/issues) with your system, the version from **About**, and what you did.

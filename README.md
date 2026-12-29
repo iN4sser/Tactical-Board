@@ -2,7 +2,7 @@
 
 A free tactics board for coaches. Place your players, animate the move, watch it in 3D and send it as a video. Runs on Windows, macOS and Linux.
 
-**[Website](https://in4sser.github.io/tactical-board/) · [Try it in your browser](https://in4sser.github.io/tactical-board/demo/) · [Download](https://github.com/iN4sser/tactical-board/releases/latest) · [Guide](https://in4sser.github.io/tactical-board/learn/)**
+**[Website](https://in4sser.github.io/Tactical-Board/) · [Try it in your browser](https://in4sser.github.io/Tactical-Board/demo/) · [Download](https://github.com/iN4sser/Tactical-Board/releases/latest) · [Guide](https://in4sser.github.io/Tactical-Board/learn/)**
 
 ![An animated attack shown in 3D](site/pictures/en-4.webp)
 
@@ -24,7 +24,7 @@ A free tactics board for coaches. Place your players, animate the move, watch it
 
 ## Install
 
-Get the file for your system from the [latest release](https://github.com/iN4sser/tactical-board/releases/latest).
+Get the file for your system from the [latest release](https://github.com/iN4sser/Tactical-Board/releases/latest).
 
 | System | File | First start |
 |---|---|---|
@@ -32,7 +32,7 @@ Get the file for your system from the [latest release](https://github.com/iN4sse
 | macOS 11 or later | `tactical-board-macos-universal.zip` | Unzip and move the app to Applications. After the first try, open **System Settings > Privacy & Security** and choose **Open Anyway**. |
 | Linux, 64-bit | `tactical-board-linux-x64.tar.gz` | Unpack and run `tactical-board`. |
 
-The macOS version has not been tried on a real Mac yet. Please [report](https://github.com/iN4sser/tactical-board/issues) any problem.
+The macOS version has not been tried on a real Mac yet. Please [report](https://github.com/iN4sser/Tactical-Board/issues) any problem.
 
 The warnings appear because the app is not signed with a paid certificate. `SHA256SUMS` in each release lets you check your download.
 
@@ -40,7 +40,7 @@ The app updates itself when a new release appears here. It needs to be in a fold
 
 ## Documentation
 
-- [Illustrated guide](https://in4sser.github.io/tactical-board/learn/): eight lessons, in all seven languages. The same lessons are inside the app, under **Learn**.
+- [Illustrated guide](https://in4sser.github.io/Tactical-Board/learn/): eight lessons, in all seven languages. The same lessons are inside the app, under **Learn**.
 - [Reference](docs/reference.md): every tool, shortcuts, sharing, command line, file format and troubleshooting
 - [How the code is organised](docs/architecture.md)
 - [Making a release](docs/releasing.md)
@@ -51,8 +51,8 @@ The app updates itself when a new release appears here. It needs to be in a fold
 Install [Rust](https://rustup.rs), then:
 
 ```
-git clone https://github.com/iN4sser/tactical-board
-cd tactical-board
+git clone https://github.com/iN4sser/Tactical-Board
+cd Tactical-Board
 cargo run --release
 ```
 

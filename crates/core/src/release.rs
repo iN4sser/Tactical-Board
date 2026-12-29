@@ -1,8 +1,8 @@
 //! Rules for updating from GitHub Releases. Network access lives in the app.
 use serde::Deserialize;
 
-pub const REPO: &str = "iN4sser/tactical-board";
-pub const SITE: &str = "https://in4sser.github.io/tactical-board/";
+pub const REPO: &str = "iN4sser/Tactical-Board";
+pub const SITE: &str = "https://in4sser.github.io/Tactical-Board/";
 pub const CHECKSUMS: &str = "SHA256SUMS";
 
 #[derive(Clone, Debug, Deserialize)]
@@ -51,10 +51,12 @@ impl Release {
         !self.draft && !self.prerelease && is_newer(&self.tag_name, current)
     }
     /// Download address, accepted only from this project's own releases.
+    /// GitHub ignores upper and lower case in repository names, so this does too.
     pub fn url(&self, name: &str) -> Option<&str> {
         let a = self.assets.iter().find(|a| a.name == name)?;
         let base = format!("https://github.com/{REPO}/releases/download/");
-        a.browser_download_url.starts_with(&base).then_some(a.browser_download_url.as_str())
+        let own = a.browser_download_url.get(..base.len()).is_some_and(|b| b.eq_ignore_ascii_case(&base));
+        own.then_some(a.browser_download_url.as_str())
     }
 }
 
@@ -93,6 +95,8 @@ mod tests {
         assert!(r.offers_update("1.0.0"));
         assert_eq!(r.url("x"), None);
         r.assets = vec![asset(&format!("https://github.com/{REPO}/releases/download/v2.0.0/x"))];
+        assert!(r.url("x").is_some());
+        r.assets = vec![asset("https://github.com/in4sser/tactical-board/releases/download/v2.0.0/x")];
         assert!(r.url("x").is_some());
         r.prerelease = true;
         assert!(!r.offers_update("1.0.0"));
